@@ -1,0 +1,17 @@
+{
+  "queries": 26,
+  "queries_with_candidates": 26,
+  "candidate_paths": 41,
+  "positive_paths": 29,
+  "negative_paths": 12,
+  "positive_rate": 0.7073170731707317,
+  "model": {
+    "bias": -0.492790861224586,
+    "weights": {
+      "prior_mean": 0.165143919037615,
+      "prior_min": 0.3049208468481038,
+      "retrieval_posterior": 1.3456122453513557,
+      "length_score": -0.2512718020698157
+    }
+  }
+}

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HybridPath-KG · 混合知识图谱推理工作台</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 44 44"><path d="M9 22h8m10 0h8M17 22l5-9m0 9l5 9"/><circle cx="8" cy="22" r="4"/><circle cx="22" cy="13" r="4"/><circle cx="22" cy="31" r="4"/><circle cx="36" cy="22" r="4"/></svg>
+      </div>
+      <div><strong>HybridPath<span>-KG</span></strong><small>可解释多跳推理工作台</small></div>
+    </div>
+    <div class="status-group"><span class="status-dot"></span><span id="healthText">正在连接本地推理服务…</span></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A* / MCTS · GENETIC OPTIMIZATION · LLM SEMANTIC GUIDANCE</p>
+        <h1>让每一条推理路径<br><em>可搜索、可校准、可核验</em></h1>
+        <p class="lead">面向知识图谱多跳路径搜索的混合框架。大模型负责理解意图，启发式搜索与遗传优化负责寻找路径，小样本校准与对比检索负责把“像答案的路”变成“有证据的路”。</p>
+      </div>
+      <div class="hero-metrics">
+        <article><span>测试集 Hits@1</span><strong id="metricHits">—</strong><small>151 条独立测试查询</small></article>
+        <article><span>MRR</span><strong id="metricMrr">—</strong><small>目标关系序列排序质量</small></article>
+        <article><span>事实可溯源率</span><strong>100%</strong><small>输出路径逐边来自知识图谱</small></article>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <aside class="query-card glass">
+        <div class="section-title"><span class="step">01</span><div><h2>提出问题</h2><p>选择或填写一条多跳路径查询</p></div></div>
+        <label>基准示例 <select id="exampleSelect"><option value="">加载中…</option></select></label>
+        <div class="field-row">
+          <label>源实体<input id="sourceInput" type="text" placeholder="例如：番茄"></label>
+          <label>目标实体<input id="targetInput" type="text" placeholder="例如：吡唑醚菌酯"></label>
+        </div>
+        <label>自然语言意图<textarea id="questionInput" rows="4" placeholder="例如：番茄容易感染的病害推荐使用什么药剂，这些药剂属于什么类别？"></textarea></label>
+        <div class="field-row">
+          <label>推理方法<select id="methodSelect">
+            <option value="full">Full HybridPath（推荐）</option>
+            <option value="hybrid_fixed_llm">混合 + LLM + 检索（未校准）</option>
+            <option value="hybrid_fixed_llm_no_retrieval">混合 + LLM（无检索）</option>
+            <option value="hybrid_fixed_lexical_retrieval">混合 + 对比检索（词面先验）</option>
+            <option value="mcts_lexical">MCTS + 词面先验</option>
+            <option value="astar_lexical">A* + 词面先验</option>
+            <option value="shortest">最短跳数基线</option>
+          </select></label>
+          <label>最大跳数<select id="hopsSelect"><option value="2">2 跳</option><option value="3">3 跳</option><option value="4" selected>4 跳</option></select></label>
+        </div>
+        <details><summary>高级搜索参数</summary><label>MCTS 模拟次数 <input id="simInput" type="number" value="100" min="20" max="300" step="10"></label></details>
+        <button id="runButton" class="primary-button"><span>开始混合推理</span><svg viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></button>
+        <p class="micro-hint">示例问题已缓存真实 Qwen 语义先验；任意新问题可配置本地模型，或自动降级到离线词面模式。</p>
+      </aside>
+
+      <section class="result-card glass" id="resultCard">
+        <div id="emptyState" class="empty-state">
+          <div class="orbit"><i></i><i></i><i></i><div class="orbit-core">KG</div></div>
+          <h2>等待一条待解释的推理路径</h2>
+          <p>从左侧选择示例并点击“开始混合推理”。系统会同时运行 A*、MCTS 与遗传优化，汇总候选路径并展示校准证据。</p>
+          <div class="pipeline-mini"><span>A*</span><b>→</b><span>MCTS</span><b>→</b><span>GA</span><b>→</b><span>LLM + Retrieval</span><b>→</b><span>Calibration</span></div>
+        </div>
+        <div id="loadingState" class="loading hidden"><div class="spinner"></div><p>正在协调三种搜索器并校准证据…</p></div>
+        <div id="resultContent" class="hidden"></div>
+      </section>
+    </section>
+
+    <section class="method-strip">
+      <article><span class="method-icon blue">A*</span><h3>启发式最佳优先</h3><p>以语义先验降低优势边代价，用剩余跳数下界估计 h(n)，优先展开最有希望的路径前缀。</p></article>
+      <article><span class="method-icon violet">MCTS</span><h3>树搜索探索</h3><p>PUCT 平衡利用与探索，沿语义先验和目标距离进行 rollout，补充 A* 未覆盖的候选。</p></article>
+      <article><span class="method-icon amber">GA</span><h3>遗传路径优化</h3><p>在合法路径种群中进行共享节点交叉与子路径变异，通过适应度保留高质量证据链。</p></article>
+      <article><span class="method-icon green">LLM</span><h3>语义意图引导</h3><p>Qwen2.5 本地模型识别问题所需关系，与词面证据融合成软先验，而不是让模型直接“凭记忆回答”。</p></article>
+      <article><span class="method-icon pink">CAL</span><h3>小样本校准与拒答</h3><p>用少量已标注路径校准先验、检索和长度的组合权重，低置信度查询保留证据并提示人工复核。</p></article>
+    </section>
+  </main>
+  <footer><span>HybridPath-KG v1.0</span><span>Grounded by construction · Uncertain by calibration</span></footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>

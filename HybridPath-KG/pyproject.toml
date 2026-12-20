@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hybridpath-kg"
+version = "1.0.0"
+description = "Hybrid A*/MCTS + genetic optimization + LLM-guided multi-hop reasoning over knowledge graphs"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+llm = ["torch>=2.5", "transformers>=4.46,<5"]
+viz = ["matplotlib>=3.9"]
+
+[project.scripts]
+hybridpath = "hybridpath.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["hybridpath*"]

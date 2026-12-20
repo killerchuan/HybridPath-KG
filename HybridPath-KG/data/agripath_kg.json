@@ -1,0 +1,4668 @@
+{
+  "entities": [
+    {
+      "id": "crop:水稻",
+      "name": "水稻",
+      "type": "crop",
+      "description": ""
+    },
+    {
+      "id": "crop:小麦",
+      "name": "小麦",
+      "type": "crop",
+      "description": ""
+    },
+    {
+      "id": "crop:玉米",
+      "name": "玉米",
+      "type": "crop",
+      "description": ""
+    },
+    {
+      "id": "crop:番茄",
+      "name": "番茄",
+      "type": "crop",
+      "description": ""
+    },
+    {
+      "id": "crop:黄瓜",
+      "name": "黄瓜",
+      "type": "crop",
+      "description": ""
+    },
+    {
+      "id": "crop:辣椒",
+      "name": "辣椒",
+      "type": "crop",
+      "description": ""
+    },
+    {
+      "id": "crop:柑橘",
+      "name": "柑橘",
+      "type": "crop",
+      "description": ""
+    },
+    {
+      "id": "crop:茶树",
+      "name": "茶树",
+      "type": "crop",
+      "description": ""
+    },
+    {
+      "id": "crop:油菜",
+      "name": "油菜",
+      "type": "crop",
+      "description": ""
+    },
+    {
+      "id": "crop:马铃薯",
+      "name": "马铃薯",
+      "type": "crop",
+      "description": ""
+    },
+    {
+      "id": "crop:大豆",
+      "name": "大豆",
+      "type": "crop",
+      "description": ""
+    },
+    {
+      "id": "crop:草莓",
+      "name": "草莓",
+      "type": "crop",
+      "description": ""
+    },
+    {
+      "id": "disease:稻瘟病",
+      "name": "稻瘟病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:水稻纹枯病",
+      "name": "水稻纹枯病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:水稻条纹叶枯病",
+      "name": "水稻条纹叶枯病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:小麦锈病",
+      "name": "小麦锈病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:小麦赤霉病",
+      "name": "小麦赤霉病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:小麦丛矮病",
+      "name": "小麦丛矮病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:玉米大斑病",
+      "name": "玉米大斑病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:玉米小斑病",
+      "name": "玉米小斑病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:玉米粗缩病",
+      "name": "玉米粗缩病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:番茄晚疫病",
+      "name": "番茄晚疫病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:番茄早疫病",
+      "name": "番茄早疫病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:番茄黄化曲叶病毒病",
+      "name": "番茄黄化曲叶病毒病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:黄瓜霜霉病",
+      "name": "黄瓜霜霉病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:黄瓜白粉病",
+      "name": "黄瓜白粉病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:黄瓜枯萎病",
+      "name": "黄瓜枯萎病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:辣椒疫病",
+      "name": "辣椒疫病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:辣椒炭疽病",
+      "name": "辣椒炭疽病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:辣椒病毒病",
+      "name": "辣椒病毒病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:柑橘溃疡病",
+      "name": "柑橘溃疡病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:柑橘黄龙病",
+      "name": "柑橘黄龙病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:柑橘炭疽病",
+      "name": "柑橘炭疽病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:茶饼病",
+      "name": "茶饼病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:茶炭疽病",
+      "name": "茶炭疽病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:茶轮斑病",
+      "name": "茶轮斑病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:油菜菌核病",
+      "name": "油菜菌核病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:油菜霜霉病",
+      "name": "油菜霜霉病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:油菜黑胫病",
+      "name": "油菜黑胫病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:马铃薯晚疫病",
+      "name": "马铃薯晚疫病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:马铃薯早疫病",
+      "name": "马铃薯早疫病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:马铃薯环腐病",
+      "name": "马铃薯环腐病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:大豆锈病",
+      "name": "大豆锈病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:大豆炭疽病",
+      "name": "大豆炭疽病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:大豆根腐病",
+      "name": "大豆根腐病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:草莓白粉病",
+      "name": "草莓白粉病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:草莓灰霉病",
+      "name": "草莓灰霉病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "disease:草莓炭疽病",
+      "name": "草莓炭疽病",
+      "type": "disease",
+      "description": ""
+    },
+    {
+      "id": "symptom:叶片黄化",
+      "name": "叶片黄化",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:褐色斑点",
+      "name": "褐色斑点",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:水渍状病斑",
+      "name": "水渍状病斑",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:灰白色霉层",
+      "name": "灰白色霉层",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:黑色霉层",
+      "name": "黑色霉层",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:白色粉状霉层",
+      "name": "白色粉状霉层",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:叶片卷曲",
+      "name": "叶片卷曲",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:植株萎蔫",
+      "name": "植株萎蔫",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:根系腐烂",
+      "name": "根系腐烂",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:果实软腐",
+      "name": "果实软腐",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:果实轮纹斑",
+      "name": "果实轮纹斑",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:茎秆褐变",
+      "name": "茎秆褐变",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:叶缘焦枯",
+      "name": "叶缘焦枯",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:叶片穿孔",
+      "name": "叶片穿孔",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:叶脉间褪绿",
+      "name": "叶脉间褪绿",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:生长矮化",
+      "name": "生长矮化",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:分蘖增多",
+      "name": "分蘖增多",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:穗颈褐变",
+      "name": "穗颈褐变",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:籽粒变色",
+      "name": "籽粒变色",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:流胶溃疡",
+      "name": "流胶溃疡",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:叶片疱疹状突起",
+      "name": "叶片疱疹状突起",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:整株枯死",
+      "name": "整株枯死",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:落花落果",
+      "name": "落花落果",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "symptom:果实畸形",
+      "name": "果实畸形",
+      "type": "symptom",
+      "description": ""
+    },
+    {
+      "id": "condition:高温高湿",
+      "name": "高温高湿",
+      "type": "condition",
+      "description": ""
+    },
+    {
+      "id": "condition:低温阴雨",
+      "name": "低温阴雨",
+      "type": "condition",
+      "description": ""
+    },
+    {
+      "id": "condition:氮肥过量",
+      "name": "氮肥过量",
+      "type": "condition",
+      "description": ""
+    },
+    {
+      "id": "condition:种植过密",
+      "name": "种植过密",
+      "type": "condition",
+      "description": ""
+    },
+    {
+      "id": "condition:通风不良",
+      "name": "通风不良",
+      "type": "condition",
+      "description": ""
+    },
+    {
+      "id": "condition:田间积水",
+      "name": "田间积水",
+      "type": "condition",
+      "description": ""
+    },
+    {
+      "id": "condition:土壤偏酸",
+      "name": "土壤偏酸",
+      "type": "condition",
+      "description": ""
+    },
+    {
+      "id": "condition:连续重茬",
+      "name": "连续重茬",
+      "type": "condition",
+      "description": ""
+    },
+    {
+      "id": "condition:温暖潮湿",
+      "name": "温暖潮湿",
+      "type": "condition",
+      "description": ""
+    },
+    {
+      "id": "condition:光照不足",
+      "name": "光照不足",
+      "type": "condition",
+      "description": ""
+    },
+    {
+      "id": "condition:伤口较多",
+      "name": "伤口较多",
+      "type": "condition",
+      "description": ""
+    },
+    {
+      "id": "condition:湿度骤变",
+      "name": "湿度骤变",
+      "type": "condition",
+      "description": ""
+    },
+    {
+      "id": "pesticide:三环唑",
+      "name": "三环唑",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:三唑类",
+      "name": "三唑类",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:稻瘟灵",
+      "name": "稻瘟灵",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:杂环类",
+      "name": "杂环类",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:井冈霉素",
+      "name": "井冈霉素",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:农用抗生素类",
+      "name": "农用抗生素类",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:噻呋酰胺",
+      "name": "噻呋酰胺",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:噻唑酰胺类",
+      "name": "噻唑酰胺类",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:叶枯唑",
+      "name": "叶枯唑",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "pesticide:春雷霉素",
+      "name": "春雷霉素",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "pesticide:中生菌素",
+      "name": "中生菌素",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "pesticide:噻菌铜",
+      "name": "噻菌铜",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:有机铜类",
+      "name": "有机铜类",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:苯醚甲环唑",
+      "name": "苯醚甲环唑",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "pesticide:戊唑醇",
+      "name": "戊唑醇",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "pesticide:吡唑醚菌酯",
+      "name": "吡唑醚菌酯",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:甲氧基丙烯酸酯类",
+      "name": "甲氧基丙烯酸酯类",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:嘧菌酯",
+      "name": "嘧菌酯",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "pesticide:烯酰吗啉",
+      "name": "烯酰吗啉",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:酰胺类",
+      "name": "酰胺类",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:霜脲氰",
+      "name": "霜脲氰",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:其他类",
+      "name": "其他类",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:甲霜灵",
+      "name": "甲霜灵",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "pesticide:代森锰锌",
+      "name": "代森锰锌",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:二硫代氨基甲酸酯类",
+      "name": "二硫代氨基甲酸酯类",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:丙森锌",
+      "name": "丙森锌",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "pesticide:百菌清",
+      "name": "百菌清",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:取代苯类",
+      "name": "取代苯类",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:异菌脲",
+      "name": "异菌脲",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:二甲酰亚胺类",
+      "name": "二甲酰亚胺类",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:腐霉利",
+      "name": "腐霉利",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "pesticide:乙烯菌核利",
+      "name": "乙烯菌核利",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "pesticide:多菌灵",
+      "name": "多菌灵",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:苯并咪唑类",
+      "name": "苯并咪唑类",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:甲基硫菌灵",
+      "name": "甲基硫菌灵",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "pesticide:噻霉酮",
+      "name": "噻霉酮",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "pesticide:氟硅唑",
+      "name": "氟硅唑",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "pesticide:咪鲜胺",
+      "name": "咪鲜胺",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:咪唑类",
+      "name": "咪唑类",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:咯菌腈",
+      "name": "咯菌腈",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:吡咯类",
+      "name": "吡咯类",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:啶酰菌胺",
+      "name": "啶酰菌胺",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:琥珀酸脱氢酶抑制剂类",
+      "name": "琥珀酸脱氢酶抑制剂类",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:氟啶胺",
+      "name": "氟啶胺",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:吡啶胺类",
+      "name": "吡啶胺类",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:辛菌胺",
+      "name": "辛菌胺",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "pesticide:吡虫啉",
+      "name": "吡虫啉",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:新烟碱类",
+      "name": "新烟碱类",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:噻嗪酮",
+      "name": "噻嗪酮",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:昆虫生长调节剂类",
+      "name": "昆虫生长调节剂类",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:烯啶虫胺",
+      "name": "烯啶虫胺",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "pesticide:啶虫脒",
+      "name": "啶虫脒",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "pesticide:高效氯氟氰菊酯",
+      "name": "高效氯氟氰菊酯",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:拟除虫菊酯类",
+      "name": "拟除虫菊酯类",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:阿维菌素",
+      "name": "阿维菌素",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:生物源杀虫剂",
+      "name": "生物源杀虫剂",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:乙基多杀菌素",
+      "name": "乙基多杀菌素",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "pesticide:螺虫乙酯",
+      "name": "螺虫乙酯",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "pesticide:氟啶虫胺腈",
+      "name": "氟啶虫胺腈",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:亚砜亚胺类",
+      "name": "亚砜亚胺类",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pesticide:苏云金杆菌",
+      "name": "苏云金杆菌",
+      "type": "pesticide",
+      "description": ""
+    },
+    {
+      "id": "class:微生物源杀虫剂",
+      "name": "微生物源杀虫剂",
+      "type": "class",
+      "description": ""
+    },
+    {
+      "id": "pest:灰飞虱",
+      "name": "灰飞虱",
+      "type": "pest",
+      "description": ""
+    },
+    {
+      "id": "pest:烟粉虱",
+      "name": "烟粉虱",
+      "type": "pest",
+      "description": ""
+    },
+    {
+      "id": "pest:柑橘木虱",
+      "name": "柑橘木虱",
+      "type": "pest",
+      "description": ""
+    },
+    {
+      "id": "pest:稻纵卷叶螟",
+      "name": "稻纵卷叶螟",
+      "type": "pest",
+      "description": ""
+    },
+    {
+      "id": "pest:二化螟",
+      "name": "二化螟",
+      "type": "pest",
+      "description": ""
+    },
+    {
+      "id": "pest:小麦蚜虫",
+      "name": "小麦蚜虫",
+      "type": "pest",
+      "description": ""
+    },
+    {
+      "id": "pest:玉米螟",
+      "name": "玉米螟",
+      "type": "pest",
+      "description": ""
+    },
+    {
+      "id": "pest:棉铃虫",
+      "name": "棉铃虫",
+      "type": "pest",
+      "description": ""
+    },
+    {
+      "id": "pest:黄瓜蚜虫",
+      "name": "黄瓜蚜虫",
+      "type": "pest",
+      "description": ""
+    },
+    {
+      "id": "pest:柑橘红蜘蛛",
+      "name": "柑橘红蜘蛛",
+      "type": "pest",
+      "description": ""
+    },
+    {
+      "id": "pest:茶小绿叶蝉",
+      "name": "茶小绿叶蝉",
+      "type": "pest",
+      "description": ""
+    },
+    {
+      "id": "pest:茶尺蠖",
+      "name": "茶尺蠖",
+      "type": "pest",
+      "description": ""
+    },
+    {
+      "id": "pest:油菜蚜虫",
+      "name": "油菜蚜虫",
+      "type": "pest",
+      "description": ""
+    },
+    {
+      "id": "pest:马铃薯蚜虫",
+      "name": "马铃薯蚜虫",
+      "type": "pest",
+      "description": ""
+    },
+    {
+      "id": "pest:大豆食心虫",
+      "name": "大豆食心虫",
+      "type": "pest",
+      "description": ""
+    },
+    {
+      "id": "pest:草莓蓟马",
+      "name": "草莓蓟马",
+      "type": "pest",
+      "description": ""
+    },
+    {
+      "id": "pest:斜纹夜蛾",
+      "name": "斜纹夜蛾",
+      "type": "pest",
+      "description": ""
+    },
+    {
+      "id": "pest:草地贪夜蛾",
+      "name": "草地贪夜蛾",
+      "type": "pest",
+      "description": ""
+    }
+  ],
+  "relations": [
+    {
+      "name": "易感病害",
+      "description": "作物容易感染的病害",
+      "direction": "forward"
+    },
+    {
+      "name": "典型症状",
+      "description": "病害表现出的症状、病斑、霉层或萎蔫等异常表现",
+      "direction": "forward"
+    },
+    {
+      "name": "高发条件",
+      "description": "病害容易发生的天气和环境条件",
+      "direction": "forward"
+    },
+    {
+      "name": "推荐药剂",
+      "description": "防治病害推荐使用的农药或药剂",
+      "direction": "forward"
+    },
+    {
+      "name": "药剂类别",
+      "description": "药剂所属的有效成分类别或种类",
+      "direction": "forward"
+    },
+    {
+      "name": "传播媒介",
+      "description": "传播病害的昆虫、害虫或介体",
+      "direction": "forward"
+    },
+    {
+      "name": "危害作物",
+      "description": "病害或害虫侵染、取食或危害的农作物",
+      "direction": "forward"
+    },
+    {
+      "name": "适宜环境",
+      "description": "病害或害虫容易繁殖、发生的适宜环境条件",
+      "direction": "forward"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0001",
+      "source": "crop:水稻",
+      "relation": "易感病害",
+      "target": "disease:稻瘟病"
+    },
+    {
+      "id": "e0002",
+      "source": "crop:水稻",
+      "relation": "易感病害",
+      "target": "disease:水稻纹枯病"
+    },
+    {
+      "id": "e0003",
+      "source": "crop:水稻",
+      "relation": "易感病害",
+      "target": "disease:水稻条纹叶枯病"
+    },
+    {
+      "id": "e0004",
+      "source": "crop:小麦",
+      "relation": "易感病害",
+      "target": "disease:小麦锈病"
+    },
+    {
+      "id": "e0005",
+      "source": "crop:小麦",
+      "relation": "易感病害",
+      "target": "disease:小麦赤霉病"
+    },
+    {
+      "id": "e0006",
+      "source": "crop:小麦",
+      "relation": "易感病害",
+      "target": "disease:小麦丛矮病"
+    },
+    {
+      "id": "e0007",
+      "source": "crop:玉米",
+      "relation": "易感病害",
+      "target": "disease:玉米大斑病"
+    },
+    {
+      "id": "e0008",
+      "source": "crop:玉米",
+      "relation": "易感病害",
+      "target": "disease:玉米小斑病"
+    },
+    {
+      "id": "e0009",
+      "source": "crop:玉米",
+      "relation": "易感病害",
+      "target": "disease:玉米粗缩病"
+    },
+    {
+      "id": "e0010",
+      "source": "crop:番茄",
+      "relation": "易感病害",
+      "target": "disease:番茄晚疫病"
+    },
+    {
+      "id": "e0011",
+      "source": "crop:番茄",
+      "relation": "易感病害",
+      "target": "disease:番茄早疫病"
+    },
+    {
+      "id": "e0012",
+      "source": "crop:番茄",
+      "relation": "易感病害",
+      "target": "disease:番茄黄化曲叶病毒病"
+    },
+    {
+      "id": "e0013",
+      "source": "crop:黄瓜",
+      "relation": "易感病害",
+      "target": "disease:黄瓜霜霉病"
+    },
+    {
+      "id": "e0014",
+      "source": "crop:黄瓜",
+      "relation": "易感病害",
+      "target": "disease:黄瓜白粉病"
+    },
+    {
+      "id": "e0015",
+      "source": "crop:黄瓜",
+      "relation": "易感病害",
+      "target": "disease:黄瓜枯萎病"
+    },
+    {
+      "id": "e0016",
+      "source": "crop:辣椒",
+      "relation": "易感病害",
+      "target": "disease:辣椒疫病"
+    },
+    {
+      "id": "e0017",
+      "source": "crop:辣椒",
+      "relation": "易感病害",
+      "target": "disease:辣椒炭疽病"
+    },
+    {
+      "id": "e0018",
+      "source": "crop:辣椒",
+      "relation": "易感病害",
+      "target": "disease:辣椒病毒病"
+    },
+    {
+      "id": "e0019",
+      "source": "crop:柑橘",
+      "relation": "易感病害",
+      "target": "disease:柑橘溃疡病"
+    },
+    {
+      "id": "e0020",
+      "source": "crop:柑橘",
+      "relation": "易感病害",
+      "target": "disease:柑橘黄龙病"
+    },
+    {
+      "id": "e0021",
+      "source": "crop:柑橘",
+      "relation": "易感病害",
+      "target": "disease:柑橘炭疽病"
+    },
+    {
+      "id": "e0022",
+      "source": "crop:茶树",
+      "relation": "易感病害",
+      "target": "disease:茶饼病"
+    },
+    {
+      "id": "e0023",
+      "source": "crop:茶树",
+      "relation": "易感病害",
+      "target": "disease:茶炭疽病"
+    },
+    {
+      "id": "e0024",
+      "source": "crop:茶树",
+      "relation": "易感病害",
+      "target": "disease:茶轮斑病"
+    },
+    {
+      "id": "e0025",
+      "source": "crop:油菜",
+      "relation": "易感病害",
+      "target": "disease:油菜菌核病"
+    },
+    {
+      "id": "e0026",
+      "source": "crop:油菜",
+      "relation": "易感病害",
+      "target": "disease:油菜霜霉病"
+    },
+    {
+      "id": "e0027",
+      "source": "crop:油菜",
+      "relation": "易感病害",
+      "target": "disease:油菜黑胫病"
+    },
+    {
+      "id": "e0028",
+      "source": "crop:马铃薯",
+      "relation": "易感病害",
+      "target": "disease:马铃薯晚疫病"
+    },
+    {
+      "id": "e0029",
+      "source": "crop:马铃薯",
+      "relation": "易感病害",
+      "target": "disease:马铃薯早疫病"
+    },
+    {
+      "id": "e0030",
+      "source": "crop:马铃薯",
+      "relation": "易感病害",
+      "target": "disease:马铃薯环腐病"
+    },
+    {
+      "id": "e0031",
+      "source": "crop:大豆",
+      "relation": "易感病害",
+      "target": "disease:大豆锈病"
+    },
+    {
+      "id": "e0032",
+      "source": "crop:大豆",
+      "relation": "易感病害",
+      "target": "disease:大豆炭疽病"
+    },
+    {
+      "id": "e0033",
+      "source": "crop:大豆",
+      "relation": "易感病害",
+      "target": "disease:大豆根腐病"
+    },
+    {
+      "id": "e0034",
+      "source": "crop:草莓",
+      "relation": "易感病害",
+      "target": "disease:草莓白粉病"
+    },
+    {
+      "id": "e0035",
+      "source": "crop:草莓",
+      "relation": "易感病害",
+      "target": "disease:草莓灰霉病"
+    },
+    {
+      "id": "e0036",
+      "source": "crop:草莓",
+      "relation": "易感病害",
+      "target": "disease:草莓炭疽病"
+    },
+    {
+      "id": "e0037",
+      "source": "disease:稻瘟病",
+      "relation": "典型症状",
+      "target": "symptom:叶片黄化"
+    },
+    {
+      "id": "e0038",
+      "source": "disease:稻瘟病",
+      "relation": "典型症状",
+      "target": "symptom:植株萎蔫"
+    },
+    {
+      "id": "e0039",
+      "source": "disease:稻瘟病",
+      "relation": "高发条件",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0040",
+      "source": "disease:稻瘟病",
+      "relation": "高发条件",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0041",
+      "source": "disease:稻瘟病",
+      "relation": "推荐药剂",
+      "target": "pesticide:稻瘟灵"
+    },
+    {
+      "id": "e0042",
+      "source": "disease:稻瘟病",
+      "relation": "推荐药剂",
+      "target": "pesticide:烯酰吗啉"
+    },
+    {
+      "id": "e0043",
+      "source": "disease:水稻纹枯病",
+      "relation": "典型症状",
+      "target": "symptom:白色粉状霉层"
+    },
+    {
+      "id": "e0044",
+      "source": "disease:水稻纹枯病",
+      "relation": "典型症状",
+      "target": "symptom:叶缘焦枯"
+    },
+    {
+      "id": "e0045",
+      "source": "disease:水稻纹枯病",
+      "relation": "高发条件",
+      "target": "condition:低温阴雨"
+    },
+    {
+      "id": "e0046",
+      "source": "disease:水稻纹枯病",
+      "relation": "高发条件",
+      "target": "condition:通风不良"
+    },
+    {
+      "id": "e0047",
+      "source": "disease:水稻纹枯病",
+      "relation": "推荐药剂",
+      "target": "pesticide:苯醚甲环唑"
+    },
+    {
+      "id": "e0048",
+      "source": "disease:水稻纹枯病",
+      "relation": "推荐药剂",
+      "target": "pesticide:腐霉利"
+    },
+    {
+      "id": "e0049",
+      "source": "disease:水稻条纹叶枯病",
+      "relation": "典型症状",
+      "target": "symptom:果实轮纹斑"
+    },
+    {
+      "id": "e0050",
+      "source": "disease:水稻条纹叶枯病",
+      "relation": "典型症状",
+      "target": "symptom:穗颈褐变"
+    },
+    {
+      "id": "e0051",
+      "source": "disease:水稻条纹叶枯病",
+      "relation": "高发条件",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0052",
+      "source": "disease:水稻条纹叶枯病",
+      "relation": "高发条件",
+      "target": "condition:田间积水"
+    },
+    {
+      "id": "e0053",
+      "source": "disease:水稻条纹叶枯病",
+      "relation": "推荐药剂",
+      "target": "pesticide:乙基多杀菌素"
+    },
+    {
+      "id": "e0054",
+      "source": "disease:水稻条纹叶枯病",
+      "relation": "推荐药剂",
+      "target": "pesticide:苏云金杆菌"
+    },
+    {
+      "id": "e0055",
+      "source": "disease:水稻条纹叶枯病",
+      "relation": "传播媒介",
+      "target": "pest:灰飞虱"
+    },
+    {
+      "id": "e0056",
+      "source": "disease:小麦锈病",
+      "relation": "典型症状",
+      "target": "symptom:生长矮化"
+    },
+    {
+      "id": "e0057",
+      "source": "disease:小麦锈病",
+      "relation": "典型症状",
+      "target": "symptom:落花落果"
+    },
+    {
+      "id": "e0058",
+      "source": "disease:小麦锈病",
+      "relation": "高发条件",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0059",
+      "source": "disease:小麦锈病",
+      "relation": "高发条件",
+      "target": "condition:土壤偏酸"
+    },
+    {
+      "id": "e0060",
+      "source": "disease:小麦锈病",
+      "relation": "推荐药剂",
+      "target": "pesticide:甲基硫菌灵"
+    },
+    {
+      "id": "e0061",
+      "source": "disease:小麦锈病",
+      "relation": "推荐药剂",
+      "target": "pesticide:噻呋酰胺"
+    },
+    {
+      "id": "e0062",
+      "source": "disease:小麦赤霉病",
+      "relation": "典型症状",
+      "target": "symptom:叶片疱疹状突起"
+    },
+    {
+      "id": "e0063",
+      "source": "disease:小麦赤霉病",
+      "relation": "典型症状",
+      "target": "symptom:灰白色霉层"
+    },
+    {
+      "id": "e0064",
+      "source": "disease:小麦赤霉病",
+      "relation": "高发条件",
+      "target": "condition:通风不良"
+    },
+    {
+      "id": "e0065",
+      "source": "disease:小麦赤霉病",
+      "relation": "高发条件",
+      "target": "condition:连续重茬"
+    },
+    {
+      "id": "e0066",
+      "source": "disease:小麦赤霉病",
+      "relation": "推荐药剂",
+      "target": "pesticide:辛菌胺"
+    },
+    {
+      "id": "e0067",
+      "source": "disease:小麦赤霉病",
+      "relation": "推荐药剂",
+      "target": "pesticide:吡唑醚菌酯"
+    },
+    {
+      "id": "e0068",
+      "source": "disease:小麦丛矮病",
+      "relation": "典型症状",
+      "target": "symptom:褐色斑点"
+    },
+    {
+      "id": "e0069",
+      "source": "disease:小麦丛矮病",
+      "relation": "典型症状",
+      "target": "symptom:根系腐烂"
+    },
+    {
+      "id": "e0070",
+      "source": "disease:小麦丛矮病",
+      "relation": "高发条件",
+      "target": "condition:田间积水"
+    },
+    {
+      "id": "e0071",
+      "source": "disease:小麦丛矮病",
+      "relation": "高发条件",
+      "target": "condition:温暖潮湿"
+    },
+    {
+      "id": "e0072",
+      "source": "disease:小麦丛矮病",
+      "relation": "推荐药剂",
+      "target": "pesticide:阿维菌素"
+    },
+    {
+      "id": "e0073",
+      "source": "disease:小麦丛矮病",
+      "relation": "推荐药剂",
+      "target": "pesticide:氟啶虫胺腈"
+    },
+    {
+      "id": "e0074",
+      "source": "disease:小麦丛矮病",
+      "relation": "传播媒介",
+      "target": "pest:灰飞虱"
+    },
+    {
+      "id": "e0075",
+      "source": "disease:玉米大斑病",
+      "relation": "典型症状",
+      "target": "symptom:叶片卷曲"
+    },
+    {
+      "id": "e0076",
+      "source": "disease:玉米大斑病",
+      "relation": "典型症状",
+      "target": "symptom:叶片穿孔"
+    },
+    {
+      "id": "e0077",
+      "source": "disease:玉米大斑病",
+      "relation": "高发条件",
+      "target": "condition:土壤偏酸"
+    },
+    {
+      "id": "e0078",
+      "source": "disease:玉米大斑病",
+      "relation": "高发条件",
+      "target": "condition:光照不足"
+    },
+    {
+      "id": "e0079",
+      "source": "disease:玉米大斑病",
+      "relation": "推荐药剂",
+      "target": "pesticide:霜脲氰"
+    },
+    {
+      "id": "e0080",
+      "source": "disease:玉米大斑病",
+      "relation": "推荐药剂",
+      "target": "pesticide:氟硅唑"
+    },
+    {
+      "id": "e0081",
+      "source": "disease:玉米小斑病",
+      "relation": "典型症状",
+      "target": "symptom:茎秆褐变"
+    },
+    {
+      "id": "e0082",
+      "source": "disease:玉米小斑病",
+      "relation": "典型症状",
+      "target": "symptom:籽粒变色"
+    },
+    {
+      "id": "e0083",
+      "source": "disease:玉米小斑病",
+      "relation": "高发条件",
+      "target": "condition:连续重茬"
+    },
+    {
+      "id": "e0084",
+      "source": "disease:玉米小斑病",
+      "relation": "高发条件",
+      "target": "condition:伤口较多"
+    },
+    {
+      "id": "e0085",
+      "source": "disease:玉米小斑病",
+      "relation": "推荐药剂",
+      "target": "pesticide:乙烯菌核利"
+    },
+    {
+      "id": "e0086",
+      "source": "disease:玉米小斑病",
+      "relation": "推荐药剂",
+      "target": "pesticide:稻瘟灵"
+    },
+    {
+      "id": "e0087",
+      "source": "disease:玉米粗缩病",
+      "relation": "典型症状",
+      "target": "symptom:分蘖增多"
+    },
+    {
+      "id": "e0088",
+      "source": "disease:玉米粗缩病",
+      "relation": "典型症状",
+      "target": "symptom:果实畸形"
+    },
+    {
+      "id": "e0089",
+      "source": "disease:玉米粗缩病",
+      "relation": "高发条件",
+      "target": "condition:温暖潮湿"
+    },
+    {
+      "id": "e0090",
+      "source": "disease:玉米粗缩病",
+      "relation": "高发条件",
+      "target": "condition:湿度骤变"
+    },
+    {
+      "id": "e0091",
+      "source": "disease:玉米粗缩病",
+      "relation": "推荐药剂",
+      "target": "pesticide:高效氯氟氰菊酯"
+    },
+    {
+      "id": "e0092",
+      "source": "disease:玉米粗缩病",
+      "relation": "推荐药剂",
+      "target": "pesticide:螺虫乙酯"
+    },
+    {
+      "id": "e0093",
+      "source": "disease:玉米粗缩病",
+      "relation": "传播媒介",
+      "target": "pest:灰飞虱"
+    },
+    {
+      "id": "e0094",
+      "source": "disease:番茄晚疫病",
+      "relation": "典型症状",
+      "target": "symptom:整株枯死"
+    },
+    {
+      "id": "e0095",
+      "source": "disease:番茄晚疫病",
+      "relation": "典型症状",
+      "target": "symptom:黑色霉层"
+    },
+    {
+      "id": "e0096",
+      "source": "disease:番茄晚疫病",
+      "relation": "高发条件",
+      "target": "condition:光照不足"
+    },
+    {
+      "id": "e0097",
+      "source": "disease:番茄晚疫病",
+      "relation": "高发条件",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0098",
+      "source": "disease:番茄晚疫病",
+      "relation": "推荐药剂",
+      "target": "pesticide:叶枯唑"
+    },
+    {
+      "id": "e0099",
+      "source": "disease:番茄晚疫病",
+      "relation": "推荐药剂",
+      "target": "pesticide:代森锰锌"
+    },
+    {
+      "id": "e0100",
+      "source": "disease:番茄早疫病",
+      "relation": "典型症状",
+      "target": "symptom:水渍状病斑"
+    },
+    {
+      "id": "e0101",
+      "source": "disease:番茄早疫病",
+      "relation": "典型症状",
+      "target": "symptom:果实软腐"
+    },
+    {
+      "id": "e0102",
+      "source": "disease:番茄早疫病",
+      "relation": "高发条件",
+      "target": "condition:伤口较多"
+    },
+    {
+      "id": "e0103",
+      "source": "disease:番茄早疫病",
+      "relation": "高发条件",
+      "target": "condition:低温阴雨"
+    },
+    {
+      "id": "e0104",
+      "source": "disease:番茄早疫病",
+      "relation": "推荐药剂",
+      "target": "pesticide:嘧菌酯"
+    },
+    {
+      "id": "e0105",
+      "source": "disease:番茄早疫病",
+      "relation": "推荐药剂",
+      "target": "pesticide:甲基硫菌灵"
+    },
+    {
+      "id": "e0106",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "relation": "典型症状",
+      "target": "symptom:植株萎蔫"
+    },
+    {
+      "id": "e0107",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "relation": "典型症状",
+      "target": "symptom:叶脉间褪绿"
+    },
+    {
+      "id": "e0108",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "relation": "高发条件",
+      "target": "condition:湿度骤变"
+    },
+    {
+      "id": "e0109",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "relation": "高发条件",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0110",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "relation": "推荐药剂",
+      "target": "pesticide:啶虫脒"
+    },
+    {
+      "id": "e0111",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "relation": "推荐药剂",
+      "target": "pesticide:乙基多杀菌素"
+    },
+    {
+      "id": "e0112",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "relation": "传播媒介",
+      "target": "pest:烟粉虱"
+    },
+    {
+      "id": "e0113",
+      "source": "disease:黄瓜霜霉病",
+      "relation": "典型症状",
+      "target": "symptom:叶缘焦枯"
+    },
+    {
+      "id": "e0114",
+      "source": "disease:黄瓜霜霉病",
+      "relation": "典型症状",
+      "target": "symptom:流胶溃疡"
+    },
+    {
+      "id": "e0115",
+      "source": "disease:黄瓜霜霉病",
+      "relation": "高发条件",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0116",
+      "source": "disease:黄瓜霜霉病",
+      "relation": "高发条件",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0117",
+      "source": "disease:黄瓜霜霉病",
+      "relation": "推荐药剂",
+      "target": "pesticide:咪鲜胺"
+    },
+    {
+      "id": "e0118",
+      "source": "disease:黄瓜霜霉病",
+      "relation": "推荐药剂",
+      "target": "pesticide:中生菌素"
+    },
+    {
+      "id": "e0119",
+      "source": "disease:黄瓜白粉病",
+      "relation": "典型症状",
+      "target": "symptom:穗颈褐变"
+    },
+    {
+      "id": "e0120",
+      "source": "disease:黄瓜白粉病",
+      "relation": "典型症状",
+      "target": "symptom:叶片黄化"
+    },
+    {
+      "id": "e0121",
+      "source": "disease:黄瓜白粉病",
+      "relation": "高发条件",
+      "target": "condition:低温阴雨"
+    },
+    {
+      "id": "e0122",
+      "source": "disease:黄瓜白粉病",
+      "relation": "高发条件",
+      "target": "condition:通风不良"
+    },
+    {
+      "id": "e0123",
+      "source": "disease:黄瓜白粉病",
+      "relation": "推荐药剂",
+      "target": "pesticide:井冈霉素"
+    },
+    {
+      "id": "e0124",
+      "source": "disease:黄瓜白粉病",
+      "relation": "推荐药剂",
+      "target": "pesticide:霜脲氰"
+    },
+    {
+      "id": "e0125",
+      "source": "disease:黄瓜枯萎病",
+      "relation": "典型症状",
+      "target": "symptom:落花落果"
+    },
+    {
+      "id": "e0126",
+      "source": "disease:黄瓜枯萎病",
+      "relation": "典型症状",
+      "target": "symptom:白色粉状霉层"
+    },
+    {
+      "id": "e0127",
+      "source": "disease:黄瓜枯萎病",
+      "relation": "高发条件",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0128",
+      "source": "disease:黄瓜枯萎病",
+      "relation": "高发条件",
+      "target": "condition:田间积水"
+    },
+    {
+      "id": "e0129",
+      "source": "disease:黄瓜枯萎病",
+      "relation": "推荐药剂",
+      "target": "pesticide:戊唑醇"
+    },
+    {
+      "id": "e0130",
+      "source": "disease:黄瓜枯萎病",
+      "relation": "推荐药剂",
+      "target": "pesticide:乙烯菌核利"
+    },
+    {
+      "id": "e0131",
+      "source": "disease:辣椒疫病",
+      "relation": "典型症状",
+      "target": "symptom:灰白色霉层"
+    },
+    {
+      "id": "e0132",
+      "source": "disease:辣椒疫病",
+      "relation": "典型症状",
+      "target": "symptom:果实轮纹斑"
+    },
+    {
+      "id": "e0133",
+      "source": "disease:辣椒疫病",
+      "relation": "高发条件",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0134",
+      "source": "disease:辣椒疫病",
+      "relation": "高发条件",
+      "target": "condition:土壤偏酸"
+    },
+    {
+      "id": "e0135",
+      "source": "disease:辣椒疫病",
+      "relation": "推荐药剂",
+      "target": "pesticide:丙森锌"
+    },
+    {
+      "id": "e0136",
+      "source": "disease:辣椒疫病",
+      "relation": "推荐药剂",
+      "target": "pesticide:啶酰菌胺"
+    },
+    {
+      "id": "e0137",
+      "source": "disease:辣椒炭疽病",
+      "relation": "典型症状",
+      "target": "symptom:根系腐烂"
+    },
+    {
+      "id": "e0138",
+      "source": "disease:辣椒炭疽病",
+      "relation": "典型症状",
+      "target": "symptom:生长矮化"
+    },
+    {
+      "id": "e0139",
+      "source": "disease:辣椒炭疽病",
+      "relation": "高发条件",
+      "target": "condition:通风不良"
+    },
+    {
+      "id": "e0140",
+      "source": "disease:辣椒炭疽病",
+      "relation": "高发条件",
+      "target": "condition:连续重茬"
+    },
+    {
+      "id": "e0141",
+      "source": "disease:辣椒炭疽病",
+      "relation": "推荐药剂",
+      "target": "pesticide:噻霉酮"
+    },
+    {
+      "id": "e0142",
+      "source": "disease:辣椒炭疽病",
+      "relation": "推荐药剂",
+      "target": "pesticide:叶枯唑"
+    },
+    {
+      "id": "e0143",
+      "source": "disease:辣椒病毒病",
+      "relation": "典型症状",
+      "target": "symptom:叶片穿孔"
+    },
+    {
+      "id": "e0144",
+      "source": "disease:辣椒病毒病",
+      "relation": "典型症状",
+      "target": "symptom:叶片疱疹状突起"
+    },
+    {
+      "id": "e0145",
+      "source": "disease:辣椒病毒病",
+      "relation": "高发条件",
+      "target": "condition:田间积水"
+    },
+    {
+      "id": "e0146",
+      "source": "disease:辣椒病毒病",
+      "relation": "高发条件",
+      "target": "condition:温暖潮湿"
+    },
+    {
+      "id": "e0147",
+      "source": "disease:辣椒病毒病",
+      "relation": "推荐药剂",
+      "target": "pesticide:三环唑"
+    },
+    {
+      "id": "e0148",
+      "source": "disease:辣椒病毒病",
+      "relation": "推荐药剂",
+      "target": "pesticide:嘧菌酯"
+    },
+    {
+      "id": "e0149",
+      "source": "disease:柑橘溃疡病",
+      "relation": "典型症状",
+      "target": "symptom:籽粒变色"
+    },
+    {
+      "id": "e0150",
+      "source": "disease:柑橘溃疡病",
+      "relation": "典型症状",
+      "target": "symptom:褐色斑点"
+    },
+    {
+      "id": "e0151",
+      "source": "disease:柑橘溃疡病",
+      "relation": "高发条件",
+      "target": "condition:土壤偏酸"
+    },
+    {
+      "id": "e0152",
+      "source": "disease:柑橘溃疡病",
+      "relation": "高发条件",
+      "target": "condition:光照不足"
+    },
+    {
+      "id": "e0153",
+      "source": "disease:柑橘溃疡病",
+      "relation": "推荐药剂",
+      "target": "pesticide:噻菌铜"
+    },
+    {
+      "id": "e0154",
+      "source": "disease:柑橘溃疡病",
+      "relation": "推荐药剂",
+      "target": "pesticide:异菌脲"
+    },
+    {
+      "id": "e0155",
+      "source": "disease:柑橘黄龙病",
+      "relation": "典型症状",
+      "target": "symptom:果实畸形"
+    },
+    {
+      "id": "e0156",
+      "source": "disease:柑橘黄龙病",
+      "relation": "典型症状",
+      "target": "symptom:叶片卷曲"
+    },
+    {
+      "id": "e0157",
+      "source": "disease:柑橘黄龙病",
+      "relation": "高发条件",
+      "target": "condition:连续重茬"
+    },
+    {
+      "id": "e0158",
+      "source": "disease:柑橘黄龙病",
+      "relation": "高发条件",
+      "target": "condition:伤口较多"
+    },
+    {
+      "id": "e0159",
+      "source": "disease:柑橘黄龙病",
+      "relation": "推荐药剂",
+      "target": "pesticide:螺虫乙酯"
+    },
+    {
+      "id": "e0160",
+      "source": "disease:柑橘黄龙病",
+      "relation": "推荐药剂",
+      "target": "pesticide:吡虫啉"
+    },
+    {
+      "id": "e0161",
+      "source": "disease:柑橘黄龙病",
+      "relation": "传播媒介",
+      "target": "pest:柑橘木虱"
+    },
+    {
+      "id": "e0162",
+      "source": "disease:柑橘炭疽病",
+      "relation": "典型症状",
+      "target": "symptom:黑色霉层"
+    },
+    {
+      "id": "e0163",
+      "source": "disease:柑橘炭疽病",
+      "relation": "典型症状",
+      "target": "symptom:茎秆褐变"
+    },
+    {
+      "id": "e0164",
+      "source": "disease:柑橘炭疽病",
+      "relation": "高发条件",
+      "target": "condition:温暖潮湿"
+    },
+    {
+      "id": "e0165",
+      "source": "disease:柑橘炭疽病",
+      "relation": "高发条件",
+      "target": "condition:湿度骤变"
+    },
+    {
+      "id": "e0166",
+      "source": "disease:柑橘炭疽病",
+      "relation": "推荐药剂",
+      "target": "pesticide:多菌灵"
+    },
+    {
+      "id": "e0167",
+      "source": "disease:柑橘炭疽病",
+      "relation": "推荐药剂",
+      "target": "pesticide:井冈霉素"
+    },
+    {
+      "id": "e0168",
+      "source": "disease:茶饼病",
+      "relation": "典型症状",
+      "target": "symptom:果实软腐"
+    },
+    {
+      "id": "e0169",
+      "source": "disease:茶饼病",
+      "relation": "典型症状",
+      "target": "symptom:分蘖增多"
+    },
+    {
+      "id": "e0170",
+      "source": "disease:茶饼病",
+      "relation": "高发条件",
+      "target": "condition:光照不足"
+    },
+    {
+      "id": "e0171",
+      "source": "disease:茶饼病",
+      "relation": "高发条件",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0172",
+      "source": "disease:茶饼病",
+      "relation": "推荐药剂",
+      "target": "pesticide:氟啶胺"
+    },
+    {
+      "id": "e0173",
+      "source": "disease:茶饼病",
+      "relation": "推荐药剂",
+      "target": "pesticide:戊唑醇"
+    },
+    {
+      "id": "e0174",
+      "source": "disease:茶炭疽病",
+      "relation": "典型症状",
+      "target": "symptom:叶脉间褪绿"
+    },
+    {
+      "id": "e0175",
+      "source": "disease:茶炭疽病",
+      "relation": "典型症状",
+      "target": "symptom:整株枯死"
+    },
+    {
+      "id": "e0176",
+      "source": "disease:茶炭疽病",
+      "relation": "高发条件",
+      "target": "condition:伤口较多"
+    },
+    {
+      "id": "e0177",
+      "source": "disease:茶炭疽病",
+      "relation": "高发条件",
+      "target": "condition:低温阴雨"
+    },
+    {
+      "id": "e0178",
+      "source": "disease:茶炭疽病",
+      "relation": "推荐药剂",
+      "target": "pesticide:春雷霉素"
+    },
+    {
+      "id": "e0179",
+      "source": "disease:茶炭疽病",
+      "relation": "推荐药剂",
+      "target": "pesticide:丙森锌"
+    },
+    {
+      "id": "e0180",
+      "source": "disease:茶轮斑病",
+      "relation": "典型症状",
+      "target": "symptom:流胶溃疡"
+    },
+    {
+      "id": "e0181",
+      "source": "disease:茶轮斑病",
+      "relation": "典型症状",
+      "target": "symptom:水渍状病斑"
+    },
+    {
+      "id": "e0182",
+      "source": "disease:茶轮斑病",
+      "relation": "高发条件",
+      "target": "condition:湿度骤变"
+    },
+    {
+      "id": "e0183",
+      "source": "disease:茶轮斑病",
+      "relation": "高发条件",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0184",
+      "source": "disease:茶轮斑病",
+      "relation": "推荐药剂",
+      "target": "pesticide:烯酰吗啉"
+    },
+    {
+      "id": "e0185",
+      "source": "disease:茶轮斑病",
+      "relation": "推荐药剂",
+      "target": "pesticide:噻霉酮"
+    },
+    {
+      "id": "e0186",
+      "source": "disease:油菜菌核病",
+      "relation": "典型症状",
+      "target": "symptom:叶片黄化"
+    },
+    {
+      "id": "e0187",
+      "source": "disease:油菜菌核病",
+      "relation": "典型症状",
+      "target": "symptom:植株萎蔫"
+    },
+    {
+      "id": "e0188",
+      "source": "disease:油菜菌核病",
+      "relation": "高发条件",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0189",
+      "source": "disease:油菜菌核病",
+      "relation": "高发条件",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0190",
+      "source": "disease:油菜菌核病",
+      "relation": "推荐药剂",
+      "target": "pesticide:腐霉利"
+    },
+    {
+      "id": "e0191",
+      "source": "disease:油菜菌核病",
+      "relation": "推荐药剂",
+      "target": "pesticide:三环唑"
+    },
+    {
+      "id": "e0192",
+      "source": "disease:油菜霜霉病",
+      "relation": "典型症状",
+      "target": "symptom:白色粉状霉层"
+    },
+    {
+      "id": "e0193",
+      "source": "disease:油菜霜霉病",
+      "relation": "典型症状",
+      "target": "symptom:叶缘焦枯"
+    },
+    {
+      "id": "e0194",
+      "source": "disease:油菜霜霉病",
+      "relation": "高发条件",
+      "target": "condition:低温阴雨"
+    },
+    {
+      "id": "e0195",
+      "source": "disease:油菜霜霉病",
+      "relation": "高发条件",
+      "target": "condition:通风不良"
+    },
+    {
+      "id": "e0196",
+      "source": "disease:油菜霜霉病",
+      "relation": "推荐药剂",
+      "target": "pesticide:咯菌腈"
+    },
+    {
+      "id": "e0197",
+      "source": "disease:油菜霜霉病",
+      "relation": "推荐药剂",
+      "target": "pesticide:噻菌铜"
+    },
+    {
+      "id": "e0198",
+      "source": "disease:油菜黑胫病",
+      "relation": "典型症状",
+      "target": "symptom:果实轮纹斑"
+    },
+    {
+      "id": "e0199",
+      "source": "disease:油菜黑胫病",
+      "relation": "典型症状",
+      "target": "symptom:穗颈褐变"
+    },
+    {
+      "id": "e0200",
+      "source": "disease:油菜黑胫病",
+      "relation": "高发条件",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0201",
+      "source": "disease:油菜黑胫病",
+      "relation": "高发条件",
+      "target": "condition:田间积水"
+    },
+    {
+      "id": "e0202",
+      "source": "disease:油菜黑胫病",
+      "relation": "推荐药剂",
+      "target": "pesticide:噻呋酰胺"
+    },
+    {
+      "id": "e0203",
+      "source": "disease:油菜黑胫病",
+      "relation": "推荐药剂",
+      "target": "pesticide:甲霜灵"
+    },
+    {
+      "id": "e0204",
+      "source": "disease:马铃薯晚疫病",
+      "relation": "典型症状",
+      "target": "symptom:生长矮化"
+    },
+    {
+      "id": "e0205",
+      "source": "disease:马铃薯晚疫病",
+      "relation": "典型症状",
+      "target": "symptom:落花落果"
+    },
+    {
+      "id": "e0206",
+      "source": "disease:马铃薯晚疫病",
+      "relation": "高发条件",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0207",
+      "source": "disease:马铃薯晚疫病",
+      "relation": "高发条件",
+      "target": "condition:土壤偏酸"
+    },
+    {
+      "id": "e0208",
+      "source": "disease:马铃薯晚疫病",
+      "relation": "推荐药剂",
+      "target": "pesticide:吡唑醚菌酯"
+    },
+    {
+      "id": "e0209",
+      "source": "disease:马铃薯晚疫病",
+      "relation": "推荐药剂",
+      "target": "pesticide:多菌灵"
+    },
+    {
+      "id": "e0210",
+      "source": "disease:马铃薯早疫病",
+      "relation": "典型症状",
+      "target": "symptom:叶片疱疹状突起"
+    },
+    {
+      "id": "e0211",
+      "source": "disease:马铃薯早疫病",
+      "relation": "典型症状",
+      "target": "symptom:灰白色霉层"
+    },
+    {
+      "id": "e0212",
+      "source": "disease:马铃薯早疫病",
+      "relation": "高发条件",
+      "target": "condition:通风不良"
+    },
+    {
+      "id": "e0213",
+      "source": "disease:马铃薯早疫病",
+      "relation": "高发条件",
+      "target": "condition:连续重茬"
+    },
+    {
+      "id": "e0214",
+      "source": "disease:马铃薯早疫病",
+      "relation": "推荐药剂",
+      "target": "pesticide:百菌清"
+    },
+    {
+      "id": "e0215",
+      "source": "disease:马铃薯早疫病",
+      "relation": "推荐药剂",
+      "target": "pesticide:氟啶胺"
+    },
+    {
+      "id": "e0216",
+      "source": "disease:马铃薯环腐病",
+      "relation": "典型症状",
+      "target": "symptom:褐色斑点"
+    },
+    {
+      "id": "e0217",
+      "source": "disease:马铃薯环腐病",
+      "relation": "典型症状",
+      "target": "symptom:根系腐烂"
+    },
+    {
+      "id": "e0218",
+      "source": "disease:马铃薯环腐病",
+      "relation": "高发条件",
+      "target": "condition:田间积水"
+    },
+    {
+      "id": "e0219",
+      "source": "disease:马铃薯环腐病",
+      "relation": "高发条件",
+      "target": "condition:温暖潮湿"
+    },
+    {
+      "id": "e0220",
+      "source": "disease:马铃薯环腐病",
+      "relation": "推荐药剂",
+      "target": "pesticide:氟硅唑"
+    },
+    {
+      "id": "e0221",
+      "source": "disease:马铃薯环腐病",
+      "relation": "推荐药剂",
+      "target": "pesticide:春雷霉素"
+    },
+    {
+      "id": "e0222",
+      "source": "disease:大豆锈病",
+      "relation": "典型症状",
+      "target": "symptom:叶片卷曲"
+    },
+    {
+      "id": "e0223",
+      "source": "disease:大豆锈病",
+      "relation": "典型症状",
+      "target": "symptom:叶片穿孔"
+    },
+    {
+      "id": "e0224",
+      "source": "disease:大豆锈病",
+      "relation": "高发条件",
+      "target": "condition:土壤偏酸"
+    },
+    {
+      "id": "e0225",
+      "source": "disease:大豆锈病",
+      "relation": "高发条件",
+      "target": "condition:光照不足"
+    },
+    {
+      "id": "e0226",
+      "source": "disease:大豆锈病",
+      "relation": "推荐药剂",
+      "target": "pesticide:稻瘟灵"
+    },
+    {
+      "id": "e0227",
+      "source": "disease:大豆锈病",
+      "relation": "推荐药剂",
+      "target": "pesticide:烯酰吗啉"
+    },
+    {
+      "id": "e0228",
+      "source": "disease:大豆炭疽病",
+      "relation": "典型症状",
+      "target": "symptom:茎秆褐变"
+    },
+    {
+      "id": "e0229",
+      "source": "disease:大豆炭疽病",
+      "relation": "典型症状",
+      "target": "symptom:籽粒变色"
+    },
+    {
+      "id": "e0230",
+      "source": "disease:大豆炭疽病",
+      "relation": "高发条件",
+      "target": "condition:连续重茬"
+    },
+    {
+      "id": "e0231",
+      "source": "disease:大豆炭疽病",
+      "relation": "高发条件",
+      "target": "condition:伤口较多"
+    },
+    {
+      "id": "e0232",
+      "source": "disease:大豆炭疽病",
+      "relation": "推荐药剂",
+      "target": "pesticide:苯醚甲环唑"
+    },
+    {
+      "id": "e0233",
+      "source": "disease:大豆炭疽病",
+      "relation": "推荐药剂",
+      "target": "pesticide:腐霉利"
+    },
+    {
+      "id": "e0234",
+      "source": "disease:大豆根腐病",
+      "relation": "典型症状",
+      "target": "symptom:分蘖增多"
+    },
+    {
+      "id": "e0235",
+      "source": "disease:大豆根腐病",
+      "relation": "典型症状",
+      "target": "symptom:果实畸形"
+    },
+    {
+      "id": "e0236",
+      "source": "disease:大豆根腐病",
+      "relation": "高发条件",
+      "target": "condition:温暖潮湿"
+    },
+    {
+      "id": "e0237",
+      "source": "disease:大豆根腐病",
+      "relation": "高发条件",
+      "target": "condition:湿度骤变"
+    },
+    {
+      "id": "e0238",
+      "source": "disease:大豆根腐病",
+      "relation": "推荐药剂",
+      "target": "pesticide:代森锰锌"
+    },
+    {
+      "id": "e0239",
+      "source": "disease:大豆根腐病",
+      "relation": "推荐药剂",
+      "target": "pesticide:咯菌腈"
+    },
+    {
+      "id": "e0240",
+      "source": "disease:草莓白粉病",
+      "relation": "典型症状",
+      "target": "symptom:整株枯死"
+    },
+    {
+      "id": "e0241",
+      "source": "disease:草莓白粉病",
+      "relation": "典型症状",
+      "target": "symptom:黑色霉层"
+    },
+    {
+      "id": "e0242",
+      "source": "disease:草莓白粉病",
+      "relation": "高发条件",
+      "target": "condition:光照不足"
+    },
+    {
+      "id": "e0243",
+      "source": "disease:草莓白粉病",
+      "relation": "高发条件",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0244",
+      "source": "disease:草莓白粉病",
+      "relation": "推荐药剂",
+      "target": "pesticide:甲基硫菌灵"
+    },
+    {
+      "id": "e0245",
+      "source": "disease:草莓白粉病",
+      "relation": "推荐药剂",
+      "target": "pesticide:噻呋酰胺"
+    },
+    {
+      "id": "e0246",
+      "source": "disease:草莓灰霉病",
+      "relation": "典型症状",
+      "target": "symptom:水渍状病斑"
+    },
+    {
+      "id": "e0247",
+      "source": "disease:草莓灰霉病",
+      "relation": "典型症状",
+      "target": "symptom:果实软腐"
+    },
+    {
+      "id": "e0248",
+      "source": "disease:草莓灰霉病",
+      "relation": "高发条件",
+      "target": "condition:伤口较多"
+    },
+    {
+      "id": "e0249",
+      "source": "disease:草莓灰霉病",
+      "relation": "高发条件",
+      "target": "condition:低温阴雨"
+    },
+    {
+      "id": "e0250",
+      "source": "disease:草莓灰霉病",
+      "relation": "推荐药剂",
+      "target": "pesticide:辛菌胺"
+    },
+    {
+      "id": "e0251",
+      "source": "disease:草莓灰霉病",
+      "relation": "推荐药剂",
+      "target": "pesticide:吡唑醚菌酯"
+    },
+    {
+      "id": "e0252",
+      "source": "disease:草莓炭疽病",
+      "relation": "典型症状",
+      "target": "symptom:植株萎蔫"
+    },
+    {
+      "id": "e0253",
+      "source": "disease:草莓炭疽病",
+      "relation": "典型症状",
+      "target": "symptom:叶脉间褪绿"
+    },
+    {
+      "id": "e0254",
+      "source": "disease:草莓炭疽病",
+      "relation": "高发条件",
+      "target": "condition:湿度骤变"
+    },
+    {
+      "id": "e0255",
+      "source": "disease:草莓炭疽病",
+      "relation": "高发条件",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0256",
+      "source": "disease:草莓炭疽病",
+      "relation": "推荐药剂",
+      "target": "pesticide:中生菌素"
+    },
+    {
+      "id": "e0257",
+      "source": "disease:草莓炭疽病",
+      "relation": "推荐药剂",
+      "target": "pesticide:百菌清"
+    },
+    {
+      "id": "e0258",
+      "source": "pesticide:三环唑",
+      "relation": "药剂类别",
+      "target": "class:三唑类"
+    },
+    {
+      "id": "e0259",
+      "source": "pesticide:稻瘟灵",
+      "relation": "药剂类别",
+      "target": "class:杂环类"
+    },
+    {
+      "id": "e0260",
+      "source": "pesticide:井冈霉素",
+      "relation": "药剂类别",
+      "target": "class:农用抗生素类"
+    },
+    {
+      "id": "e0261",
+      "source": "pesticide:噻呋酰胺",
+      "relation": "药剂类别",
+      "target": "class:噻唑酰胺类"
+    },
+    {
+      "id": "e0262",
+      "source": "pesticide:叶枯唑",
+      "relation": "药剂类别",
+      "target": "class:杂环类"
+    },
+    {
+      "id": "e0263",
+      "source": "pesticide:春雷霉素",
+      "relation": "药剂类别",
+      "target": "class:农用抗生素类"
+    },
+    {
+      "id": "e0264",
+      "source": "pesticide:中生菌素",
+      "relation": "药剂类别",
+      "target": "class:农用抗生素类"
+    },
+    {
+      "id": "e0265",
+      "source": "pesticide:噻菌铜",
+      "relation": "药剂类别",
+      "target": "class:有机铜类"
+    },
+    {
+      "id": "e0266",
+      "source": "pesticide:苯醚甲环唑",
+      "relation": "药剂类别",
+      "target": "class:三唑类"
+    },
+    {
+      "id": "e0267",
+      "source": "pesticide:戊唑醇",
+      "relation": "药剂类别",
+      "target": "class:三唑类"
+    },
+    {
+      "id": "e0268",
+      "source": "pesticide:吡唑醚菌酯",
+      "relation": "药剂类别",
+      "target": "class:甲氧基丙烯酸酯类"
+    },
+    {
+      "id": "e0269",
+      "source": "pesticide:嘧菌酯",
+      "relation": "药剂类别",
+      "target": "class:甲氧基丙烯酸酯类"
+    },
+    {
+      "id": "e0270",
+      "source": "pesticide:烯酰吗啉",
+      "relation": "药剂类别",
+      "target": "class:酰胺类"
+    },
+    {
+      "id": "e0271",
+      "source": "pesticide:霜脲氰",
+      "relation": "药剂类别",
+      "target": "class:其他类"
+    },
+    {
+      "id": "e0272",
+      "source": "pesticide:甲霜灵",
+      "relation": "药剂类别",
+      "target": "class:酰胺类"
+    },
+    {
+      "id": "e0273",
+      "source": "pesticide:代森锰锌",
+      "relation": "药剂类别",
+      "target": "class:二硫代氨基甲酸酯类"
+    },
+    {
+      "id": "e0274",
+      "source": "pesticide:丙森锌",
+      "relation": "药剂类别",
+      "target": "class:二硫代氨基甲酸酯类"
+    },
+    {
+      "id": "e0275",
+      "source": "pesticide:百菌清",
+      "relation": "药剂类别",
+      "target": "class:取代苯类"
+    },
+    {
+      "id": "e0276",
+      "source": "pesticide:异菌脲",
+      "relation": "药剂类别",
+      "target": "class:二甲酰亚胺类"
+    },
+    {
+      "id": "e0277",
+      "source": "pesticide:腐霉利",
+      "relation": "药剂类别",
+      "target": "class:二甲酰亚胺类"
+    },
+    {
+      "id": "e0278",
+      "source": "pesticide:乙烯菌核利",
+      "relation": "药剂类别",
+      "target": "class:二甲酰亚胺类"
+    },
+    {
+      "id": "e0279",
+      "source": "pesticide:多菌灵",
+      "relation": "药剂类别",
+      "target": "class:苯并咪唑类"
+    },
+    {
+      "id": "e0280",
+      "source": "pesticide:甲基硫菌灵",
+      "relation": "药剂类别",
+      "target": "class:苯并咪唑类"
+    },
+    {
+      "id": "e0281",
+      "source": "pesticide:噻霉酮",
+      "relation": "药剂类别",
+      "target": "class:杂环类"
+    },
+    {
+      "id": "e0282",
+      "source": "pesticide:氟硅唑",
+      "relation": "药剂类别",
+      "target": "class:三唑类"
+    },
+    {
+      "id": "e0283",
+      "source": "pesticide:咪鲜胺",
+      "relation": "药剂类别",
+      "target": "class:咪唑类"
+    },
+    {
+      "id": "e0284",
+      "source": "pesticide:咯菌腈",
+      "relation": "药剂类别",
+      "target": "class:吡咯类"
+    },
+    {
+      "id": "e0285",
+      "source": "pesticide:啶酰菌胺",
+      "relation": "药剂类别",
+      "target": "class:琥珀酸脱氢酶抑制剂类"
+    },
+    {
+      "id": "e0286",
+      "source": "pesticide:氟啶胺",
+      "relation": "药剂类别",
+      "target": "class:吡啶胺类"
+    },
+    {
+      "id": "e0287",
+      "source": "pesticide:辛菌胺",
+      "relation": "药剂类别",
+      "target": "class:其他类"
+    },
+    {
+      "id": "e0288",
+      "source": "pesticide:吡虫啉",
+      "relation": "药剂类别",
+      "target": "class:新烟碱类"
+    },
+    {
+      "id": "e0289",
+      "source": "pesticide:噻嗪酮",
+      "relation": "药剂类别",
+      "target": "class:昆虫生长调节剂类"
+    },
+    {
+      "id": "e0290",
+      "source": "pesticide:烯啶虫胺",
+      "relation": "药剂类别",
+      "target": "class:新烟碱类"
+    },
+    {
+      "id": "e0291",
+      "source": "pesticide:啶虫脒",
+      "relation": "药剂类别",
+      "target": "class:新烟碱类"
+    },
+    {
+      "id": "e0292",
+      "source": "pesticide:高效氯氟氰菊酯",
+      "relation": "药剂类别",
+      "target": "class:拟除虫菊酯类"
+    },
+    {
+      "id": "e0293",
+      "source": "pesticide:阿维菌素",
+      "relation": "药剂类别",
+      "target": "class:生物源杀虫剂"
+    },
+    {
+      "id": "e0294",
+      "source": "pesticide:乙基多杀菌素",
+      "relation": "药剂类别",
+      "target": "class:生物源杀虫剂"
+    },
+    {
+      "id": "e0295",
+      "source": "pesticide:螺虫乙酯",
+      "relation": "药剂类别",
+      "target": "class:昆虫生长调节剂类"
+    },
+    {
+      "id": "e0296",
+      "source": "pesticide:氟啶虫胺腈",
+      "relation": "药剂类别",
+      "target": "class:亚砜亚胺类"
+    },
+    {
+      "id": "e0297",
+      "source": "pesticide:苏云金杆菌",
+      "relation": "药剂类别",
+      "target": "class:微生物源杀虫剂"
+    },
+    {
+      "id": "e0298",
+      "source": "pest:灰飞虱",
+      "relation": "危害作物",
+      "target": "crop:水稻"
+    },
+    {
+      "id": "e0299",
+      "source": "pest:灰飞虱",
+      "relation": "危害作物",
+      "target": "crop:小麦"
+    },
+    {
+      "id": "e0300",
+      "source": "pest:灰飞虱",
+      "relation": "危害作物",
+      "target": "crop:玉米"
+    },
+    {
+      "id": "e0301",
+      "source": "pest:灰飞虱",
+      "relation": "适宜环境",
+      "target": "condition:温暖潮湿"
+    },
+    {
+      "id": "e0302",
+      "source": "pest:灰飞虱",
+      "relation": "适宜环境",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0303",
+      "source": "pest:烟粉虱",
+      "relation": "危害作物",
+      "target": "crop:番茄"
+    },
+    {
+      "id": "e0304",
+      "source": "pest:烟粉虱",
+      "relation": "危害作物",
+      "target": "crop:黄瓜"
+    },
+    {
+      "id": "e0305",
+      "source": "pest:烟粉虱",
+      "relation": "危害作物",
+      "target": "crop:辣椒"
+    },
+    {
+      "id": "e0306",
+      "source": "pest:烟粉虱",
+      "relation": "适宜环境",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0307",
+      "source": "pest:烟粉虱",
+      "relation": "适宜环境",
+      "target": "condition:通风不良"
+    },
+    {
+      "id": "e0308",
+      "source": "pest:柑橘木虱",
+      "relation": "危害作物",
+      "target": "crop:柑橘"
+    },
+    {
+      "id": "e0309",
+      "source": "pest:柑橘木虱",
+      "relation": "适宜环境",
+      "target": "condition:温暖潮湿"
+    },
+    {
+      "id": "e0310",
+      "source": "pest:柑橘木虱",
+      "relation": "适宜环境",
+      "target": "condition:光照不足"
+    },
+    {
+      "id": "e0311",
+      "source": "pest:稻纵卷叶螟",
+      "relation": "危害作物",
+      "target": "crop:水稻"
+    },
+    {
+      "id": "e0312",
+      "source": "pest:稻纵卷叶螟",
+      "relation": "适宜环境",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0313",
+      "source": "pest:稻纵卷叶螟",
+      "relation": "适宜环境",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0314",
+      "source": "pest:二化螟",
+      "relation": "危害作物",
+      "target": "crop:水稻"
+    },
+    {
+      "id": "e0315",
+      "source": "pest:二化螟",
+      "relation": "适宜环境",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0316",
+      "source": "pest:二化螟",
+      "relation": "适宜环境",
+      "target": "condition:田间积水"
+    },
+    {
+      "id": "e0317",
+      "source": "pest:小麦蚜虫",
+      "relation": "危害作物",
+      "target": "crop:小麦"
+    },
+    {
+      "id": "e0318",
+      "source": "pest:小麦蚜虫",
+      "relation": "适宜环境",
+      "target": "condition:低温阴雨"
+    },
+    {
+      "id": "e0319",
+      "source": "pest:小麦蚜虫",
+      "relation": "适宜环境",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0320",
+      "source": "pest:玉米螟",
+      "relation": "危害作物",
+      "target": "crop:玉米"
+    },
+    {
+      "id": "e0321",
+      "source": "pest:玉米螟",
+      "relation": "危害作物",
+      "target": "crop:辣椒"
+    },
+    {
+      "id": "e0322",
+      "source": "pest:玉米螟",
+      "relation": "适宜环境",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0323",
+      "source": "pest:玉米螟",
+      "relation": "适宜环境",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0324",
+      "source": "pest:棉铃虫",
+      "relation": "危害作物",
+      "target": "crop:番茄"
+    },
+    {
+      "id": "e0325",
+      "source": "pest:棉铃虫",
+      "relation": "危害作物",
+      "target": "crop:辣椒"
+    },
+    {
+      "id": "e0326",
+      "source": "pest:棉铃虫",
+      "relation": "危害作物",
+      "target": "crop:玉米"
+    },
+    {
+      "id": "e0327",
+      "source": "pest:棉铃虫",
+      "relation": "适宜环境",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0328",
+      "source": "pest:棉铃虫",
+      "relation": "适宜环境",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0329",
+      "source": "pest:黄瓜蚜虫",
+      "relation": "危害作物",
+      "target": "crop:黄瓜"
+    },
+    {
+      "id": "e0330",
+      "source": "pest:黄瓜蚜虫",
+      "relation": "适宜环境",
+      "target": "condition:通风不良"
+    },
+    {
+      "id": "e0331",
+      "source": "pest:黄瓜蚜虫",
+      "relation": "适宜环境",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0332",
+      "source": "pest:柑橘红蜘蛛",
+      "relation": "危害作物",
+      "target": "crop:柑橘"
+    },
+    {
+      "id": "e0333",
+      "source": "pest:柑橘红蜘蛛",
+      "relation": "适宜环境",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0334",
+      "source": "pest:柑橘红蜘蛛",
+      "relation": "适宜环境",
+      "target": "condition:光照不足"
+    },
+    {
+      "id": "e0335",
+      "source": "pest:茶小绿叶蝉",
+      "relation": "危害作物",
+      "target": "crop:茶树"
+    },
+    {
+      "id": "e0336",
+      "source": "pest:茶小绿叶蝉",
+      "relation": "适宜环境",
+      "target": "condition:温暖潮湿"
+    },
+    {
+      "id": "e0337",
+      "source": "pest:茶小绿叶蝉",
+      "relation": "适宜环境",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0338",
+      "source": "pest:茶尺蠖",
+      "relation": "危害作物",
+      "target": "crop:茶树"
+    },
+    {
+      "id": "e0339",
+      "source": "pest:茶尺蠖",
+      "relation": "适宜环境",
+      "target": "condition:温暖潮湿"
+    },
+    {
+      "id": "e0340",
+      "source": "pest:茶尺蠖",
+      "relation": "适宜环境",
+      "target": "condition:通风不良"
+    },
+    {
+      "id": "e0341",
+      "source": "pest:油菜蚜虫",
+      "relation": "危害作物",
+      "target": "crop:油菜"
+    },
+    {
+      "id": "e0342",
+      "source": "pest:油菜蚜虫",
+      "relation": "适宜环境",
+      "target": "condition:低温阴雨"
+    },
+    {
+      "id": "e0343",
+      "source": "pest:油菜蚜虫",
+      "relation": "适宜环境",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0344",
+      "source": "pest:马铃薯蚜虫",
+      "relation": "危害作物",
+      "target": "crop:马铃薯"
+    },
+    {
+      "id": "e0345",
+      "source": "pest:马铃薯蚜虫",
+      "relation": "适宜环境",
+      "target": "condition:低温阴雨"
+    },
+    {
+      "id": "e0346",
+      "source": "pest:马铃薯蚜虫",
+      "relation": "适宜环境",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0347",
+      "source": "pest:大豆食心虫",
+      "relation": "危害作物",
+      "target": "crop:大豆"
+    },
+    {
+      "id": "e0348",
+      "source": "pest:大豆食心虫",
+      "relation": "适宜环境",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0349",
+      "source": "pest:大豆食心虫",
+      "relation": "适宜环境",
+      "target": "condition:田间积水"
+    },
+    {
+      "id": "e0350",
+      "source": "pest:草莓蓟马",
+      "relation": "危害作物",
+      "target": "crop:草莓"
+    },
+    {
+      "id": "e0351",
+      "source": "pest:草莓蓟马",
+      "relation": "适宜环境",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0352",
+      "source": "pest:草莓蓟马",
+      "relation": "适宜环境",
+      "target": "condition:通风不良"
+    },
+    {
+      "id": "e0353",
+      "source": "pest:斜纹夜蛾",
+      "relation": "危害作物",
+      "target": "crop:番茄"
+    },
+    {
+      "id": "e0354",
+      "source": "pest:斜纹夜蛾",
+      "relation": "危害作物",
+      "target": "crop:辣椒"
+    },
+    {
+      "id": "e0355",
+      "source": "pest:斜纹夜蛾",
+      "relation": "危害作物",
+      "target": "crop:草莓"
+    },
+    {
+      "id": "e0356",
+      "source": "pest:斜纹夜蛾",
+      "relation": "适宜环境",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0357",
+      "source": "pest:斜纹夜蛾",
+      "relation": "适宜环境",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0358",
+      "source": "pest:草地贪夜蛾",
+      "relation": "危害作物",
+      "target": "crop:玉米"
+    },
+    {
+      "id": "e0359",
+      "source": "pest:草地贪夜蛾",
+      "relation": "适宜环境",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0360",
+      "source": "pest:草地贪夜蛾",
+      "relation": "适宜环境",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0361",
+      "source": "crop:水稻",
+      "relation": "高发条件",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0362",
+      "source": "crop:水稻",
+      "relation": "典型症状",
+      "target": "symptom:叶片黄化"
+    },
+    {
+      "id": "e0363",
+      "source": "crop:水稻",
+      "relation": "高发条件",
+      "target": "condition:田间积水"
+    },
+    {
+      "id": "e0364",
+      "source": "crop:水稻",
+      "relation": "典型症状",
+      "target": "symptom:白色粉状霉层"
+    },
+    {
+      "id": "e0365",
+      "source": "crop:水稻",
+      "relation": "推荐药剂",
+      "target": "pesticide:稻瘟灵"
+    },
+    {
+      "id": "e0366",
+      "source": "crop:水稻",
+      "relation": "推荐药剂",
+      "target": "pesticide:嘧菌酯"
+    },
+    {
+      "id": "e0367",
+      "source": "crop:水稻",
+      "relation": "推荐药剂",
+      "target": "pesticide:多菌灵"
+    },
+    {
+      "id": "e0368",
+      "source": "disease:稻瘟病",
+      "relation": "危害作物",
+      "target": "crop:水稻"
+    },
+    {
+      "id": "e0369",
+      "source": "disease:稻瘟病",
+      "relation": "适宜环境",
+      "target": "condition:低温阴雨"
+    },
+    {
+      "id": "e0370",
+      "source": "disease:稻瘟病",
+      "relation": "适宜环境",
+      "target": "condition:土壤偏酸"
+    },
+    {
+      "id": "e0371",
+      "source": "disease:水稻纹枯病",
+      "relation": "危害作物",
+      "target": "crop:水稻"
+    },
+    {
+      "id": "e0372",
+      "source": "disease:水稻纹枯病",
+      "relation": "适宜环境",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0373",
+      "source": "disease:水稻纹枯病",
+      "relation": "适宜环境",
+      "target": "condition:连续重茬"
+    },
+    {
+      "id": "e0374",
+      "source": "disease:水稻条纹叶枯病",
+      "relation": "危害作物",
+      "target": "crop:水稻"
+    },
+    {
+      "id": "e0375",
+      "source": "disease:水稻条纹叶枯病",
+      "relation": "适宜环境",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0376",
+      "source": "disease:水稻条纹叶枯病",
+      "relation": "适宜环境",
+      "target": "condition:温暖潮湿"
+    },
+    {
+      "id": "e0377",
+      "source": "crop:小麦",
+      "relation": "高发条件",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0378",
+      "source": "crop:小麦",
+      "relation": "典型症状",
+      "target": "symptom:植株萎蔫"
+    },
+    {
+      "id": "e0379",
+      "source": "crop:小麦",
+      "relation": "高发条件",
+      "target": "condition:温暖潮湿"
+    },
+    {
+      "id": "e0380",
+      "source": "crop:小麦",
+      "relation": "典型症状",
+      "target": "symptom:叶缘焦枯"
+    },
+    {
+      "id": "e0381",
+      "source": "crop:小麦",
+      "relation": "推荐药剂",
+      "target": "pesticide:叶枯唑"
+    },
+    {
+      "id": "e0382",
+      "source": "crop:小麦",
+      "relation": "推荐药剂",
+      "target": "pesticide:甲霜灵"
+    },
+    {
+      "id": "e0383",
+      "source": "crop:小麦",
+      "relation": "推荐药剂",
+      "target": "pesticide:氟硅唑"
+    },
+    {
+      "id": "e0384",
+      "source": "disease:小麦锈病",
+      "relation": "危害作物",
+      "target": "crop:小麦"
+    },
+    {
+      "id": "e0385",
+      "source": "disease:小麦锈病",
+      "relation": "适宜环境",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0386",
+      "source": "disease:小麦锈病",
+      "relation": "适宜环境",
+      "target": "condition:连续重茬"
+    },
+    {
+      "id": "e0387",
+      "source": "disease:小麦赤霉病",
+      "relation": "危害作物",
+      "target": "crop:小麦"
+    },
+    {
+      "id": "e0388",
+      "source": "disease:小麦赤霉病",
+      "relation": "适宜环境",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0389",
+      "source": "disease:小麦赤霉病",
+      "relation": "适宜环境",
+      "target": "condition:温暖潮湿"
+    },
+    {
+      "id": "e0390",
+      "source": "disease:小麦丛矮病",
+      "relation": "危害作物",
+      "target": "crop:小麦"
+    },
+    {
+      "id": "e0391",
+      "source": "disease:小麦丛矮病",
+      "relation": "适宜环境",
+      "target": "condition:通风不良"
+    },
+    {
+      "id": "e0392",
+      "source": "disease:小麦丛矮病",
+      "relation": "适宜环境",
+      "target": "condition:光照不足"
+    },
+    {
+      "id": "e0393",
+      "source": "crop:玉米",
+      "relation": "高发条件",
+      "target": "condition:土壤偏酸"
+    },
+    {
+      "id": "e0394",
+      "source": "crop:玉米",
+      "relation": "典型症状",
+      "target": "symptom:叶脉间褪绿"
+    },
+    {
+      "id": "e0395",
+      "source": "crop:玉米",
+      "relation": "高发条件",
+      "target": "condition:湿度骤变"
+    },
+    {
+      "id": "e0396",
+      "source": "crop:玉米",
+      "relation": "典型症状",
+      "target": "symptom:流胶溃疡"
+    },
+    {
+      "id": "e0397",
+      "source": "crop:玉米",
+      "relation": "推荐药剂",
+      "target": "pesticide:噻菌铜"
+    },
+    {
+      "id": "e0398",
+      "source": "crop:玉米",
+      "relation": "推荐药剂",
+      "target": "pesticide:百菌清"
+    },
+    {
+      "id": "e0399",
+      "source": "crop:玉米",
+      "relation": "推荐药剂",
+      "target": "pesticide:啶酰菌胺"
+    },
+    {
+      "id": "e0400",
+      "source": "disease:玉米大斑病",
+      "relation": "危害作物",
+      "target": "crop:玉米"
+    },
+    {
+      "id": "e0401",
+      "source": "disease:玉米大斑病",
+      "relation": "适宜环境",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0402",
+      "source": "disease:玉米大斑病",
+      "relation": "适宜环境",
+      "target": "condition:温暖潮湿"
+    },
+    {
+      "id": "e0403",
+      "source": "disease:玉米小斑病",
+      "relation": "危害作物",
+      "target": "crop:玉米"
+    },
+    {
+      "id": "e0404",
+      "source": "disease:玉米小斑病",
+      "relation": "适宜环境",
+      "target": "condition:通风不良"
+    },
+    {
+      "id": "e0405",
+      "source": "disease:玉米小斑病",
+      "relation": "适宜环境",
+      "target": "condition:光照不足"
+    },
+    {
+      "id": "e0406",
+      "source": "disease:玉米粗缩病",
+      "relation": "危害作物",
+      "target": "crop:玉米"
+    },
+    {
+      "id": "e0407",
+      "source": "disease:玉米粗缩病",
+      "relation": "适宜环境",
+      "target": "condition:田间积水"
+    },
+    {
+      "id": "e0408",
+      "source": "disease:玉米粗缩病",
+      "relation": "适宜环境",
+      "target": "condition:伤口较多"
+    },
+    {
+      "id": "e0409",
+      "source": "crop:番茄",
+      "relation": "高发条件",
+      "target": "condition:光照不足"
+    },
+    {
+      "id": "e0410",
+      "source": "crop:番茄",
+      "relation": "典型症状",
+      "target": "symptom:整株枯死"
+    },
+    {
+      "id": "e0411",
+      "source": "crop:番茄",
+      "relation": "高发条件",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0412",
+      "source": "crop:番茄",
+      "relation": "典型症状",
+      "target": "symptom:水渍状病斑"
+    },
+    {
+      "id": "e0413",
+      "source": "crop:番茄",
+      "relation": "推荐药剂",
+      "target": "pesticide:吡唑醚菌酯"
+    },
+    {
+      "id": "e0414",
+      "source": "crop:番茄",
+      "relation": "推荐药剂",
+      "target": "pesticide:乙烯菌核利"
+    },
+    {
+      "id": "e0415",
+      "source": "crop:番茄",
+      "relation": "推荐药剂",
+      "target": "pesticide:三环唑"
+    },
+    {
+      "id": "e0416",
+      "source": "disease:番茄晚疫病",
+      "relation": "危害作物",
+      "target": "crop:番茄"
+    },
+    {
+      "id": "e0417",
+      "source": "disease:番茄晚疫病",
+      "relation": "适宜环境",
+      "target": "condition:通风不良"
+    },
+    {
+      "id": "e0418",
+      "source": "disease:番茄晚疫病",
+      "relation": "适宜环境",
+      "target": "condition:光照不足"
+    },
+    {
+      "id": "e0419",
+      "source": "disease:番茄早疫病",
+      "relation": "危害作物",
+      "target": "crop:番茄"
+    },
+    {
+      "id": "e0420",
+      "source": "disease:番茄早疫病",
+      "relation": "适宜环境",
+      "target": "condition:田间积水"
+    },
+    {
+      "id": "e0421",
+      "source": "disease:番茄早疫病",
+      "relation": "适宜环境",
+      "target": "condition:伤口较多"
+    },
+    {
+      "id": "e0422",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "relation": "危害作物",
+      "target": "crop:番茄"
+    },
+    {
+      "id": "e0423",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "relation": "适宜环境",
+      "target": "condition:土壤偏酸"
+    },
+    {
+      "id": "e0424",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "relation": "适宜环境",
+      "target": "condition:湿度骤变"
+    },
+    {
+      "id": "e0425",
+      "source": "crop:黄瓜",
+      "relation": "高发条件",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0426",
+      "source": "crop:黄瓜",
+      "relation": "典型症状",
+      "target": "symptom:黑色霉层"
+    },
+    {
+      "id": "e0427",
+      "source": "crop:黄瓜",
+      "relation": "高发条件",
+      "target": "condition:田间积水"
+    },
+    {
+      "id": "e0428",
+      "source": "crop:黄瓜",
+      "relation": "典型症状",
+      "target": "symptom:果实软腐"
+    },
+    {
+      "id": "e0429",
+      "source": "crop:黄瓜",
+      "relation": "推荐药剂",
+      "target": "pesticide:霜脲氰"
+    },
+    {
+      "id": "e0430",
+      "source": "crop:黄瓜",
+      "relation": "推荐药剂",
+      "target": "pesticide:噻霉酮"
+    },
+    {
+      "id": "e0431",
+      "source": "crop:黄瓜",
+      "relation": "推荐药剂",
+      "target": "pesticide:噻呋酰胺"
+    },
+    {
+      "id": "e0432",
+      "source": "disease:黄瓜霜霉病",
+      "relation": "危害作物",
+      "target": "crop:黄瓜"
+    },
+    {
+      "id": "e0433",
+      "source": "disease:黄瓜霜霉病",
+      "relation": "适宜环境",
+      "target": "condition:田间积水"
+    },
+    {
+      "id": "e0434",
+      "source": "disease:黄瓜霜霉病",
+      "relation": "适宜环境",
+      "target": "condition:伤口较多"
+    },
+    {
+      "id": "e0435",
+      "source": "disease:黄瓜白粉病",
+      "relation": "危害作物",
+      "target": "crop:黄瓜"
+    },
+    {
+      "id": "e0436",
+      "source": "disease:黄瓜白粉病",
+      "relation": "适宜环境",
+      "target": "condition:土壤偏酸"
+    },
+    {
+      "id": "e0437",
+      "source": "disease:黄瓜白粉病",
+      "relation": "适宜环境",
+      "target": "condition:湿度骤变"
+    },
+    {
+      "id": "e0438",
+      "source": "disease:黄瓜枯萎病",
+      "relation": "危害作物",
+      "target": "crop:黄瓜"
+    },
+    {
+      "id": "e0439",
+      "source": "disease:黄瓜枯萎病",
+      "relation": "适宜环境",
+      "target": "condition:连续重茬"
+    },
+    {
+      "id": "e0440",
+      "source": "disease:黄瓜枯萎病",
+      "relation": "适宜环境",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0441",
+      "source": "crop:辣椒",
+      "relation": "高发条件",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0442",
+      "source": "crop:辣椒",
+      "relation": "典型症状",
+      "target": "symptom:茎秆褐变"
+    },
+    {
+      "id": "e0443",
+      "source": "crop:辣椒",
+      "relation": "高发条件",
+      "target": "condition:温暖潮湿"
+    },
+    {
+      "id": "e0444",
+      "source": "crop:辣椒",
+      "relation": "典型症状",
+      "target": "symptom:分蘖增多"
+    },
+    {
+      "id": "e0445",
+      "source": "crop:辣椒",
+      "relation": "推荐药剂",
+      "target": "pesticide:丙森锌"
+    },
+    {
+      "id": "e0446",
+      "source": "crop:辣椒",
+      "relation": "推荐药剂",
+      "target": "pesticide:咯菌腈"
+    },
+    {
+      "id": "e0447",
+      "source": "crop:辣椒",
+      "relation": "推荐药剂",
+      "target": "pesticide:中生菌素"
+    },
+    {
+      "id": "e0448",
+      "source": "disease:辣椒疫病",
+      "relation": "危害作物",
+      "target": "crop:辣椒"
+    },
+    {
+      "id": "e0449",
+      "source": "disease:辣椒疫病",
+      "relation": "适宜环境",
+      "target": "condition:土壤偏酸"
+    },
+    {
+      "id": "e0450",
+      "source": "disease:辣椒疫病",
+      "relation": "适宜环境",
+      "target": "condition:湿度骤变"
+    },
+    {
+      "id": "e0451",
+      "source": "disease:辣椒炭疽病",
+      "relation": "危害作物",
+      "target": "crop:辣椒"
+    },
+    {
+      "id": "e0452",
+      "source": "disease:辣椒炭疽病",
+      "relation": "适宜环境",
+      "target": "condition:连续重茬"
+    },
+    {
+      "id": "e0453",
+      "source": "disease:辣椒炭疽病",
+      "relation": "适宜环境",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0454",
+      "source": "disease:辣椒病毒病",
+      "relation": "危害作物",
+      "target": "crop:辣椒"
+    },
+    {
+      "id": "e0455",
+      "source": "disease:辣椒病毒病",
+      "relation": "适宜环境",
+      "target": "condition:温暖潮湿"
+    },
+    {
+      "id": "e0456",
+      "source": "disease:辣椒病毒病",
+      "relation": "适宜环境",
+      "target": "condition:低温阴雨"
+    },
+    {
+      "id": "e0457",
+      "source": "crop:柑橘",
+      "relation": "高发条件",
+      "target": "condition:土壤偏酸"
+    },
+    {
+      "id": "e0458",
+      "source": "crop:柑橘",
+      "relation": "典型症状",
+      "target": "symptom:籽粒变色"
+    },
+    {
+      "id": "e0459",
+      "source": "crop:柑橘",
+      "relation": "高发条件",
+      "target": "condition:湿度骤变"
+    },
+    {
+      "id": "e0460",
+      "source": "crop:柑橘",
+      "relation": "典型症状",
+      "target": "symptom:果实畸形"
+    },
+    {
+      "id": "e0461",
+      "source": "crop:柑橘",
+      "relation": "推荐药剂",
+      "target": "pesticide:腐霉利"
+    },
+    {
+      "id": "e0462",
+      "source": "crop:柑橘",
+      "relation": "推荐药剂",
+      "target": "pesticide:辛菌胺"
+    },
+    {
+      "id": "e0463",
+      "source": "crop:柑橘",
+      "relation": "推荐药剂",
+      "target": "pesticide:戊唑醇"
+    },
+    {
+      "id": "e0464",
+      "source": "disease:柑橘溃疡病",
+      "relation": "危害作物",
+      "target": "crop:柑橘"
+    },
+    {
+      "id": "e0465",
+      "source": "disease:柑橘溃疡病",
+      "relation": "适宜环境",
+      "target": "condition:连续重茬"
+    },
+    {
+      "id": "e0466",
+      "source": "disease:柑橘溃疡病",
+      "relation": "适宜环境",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0467",
+      "source": "disease:柑橘黄龙病",
+      "relation": "危害作物",
+      "target": "crop:柑橘"
+    },
+    {
+      "id": "e0468",
+      "source": "disease:柑橘黄龙病",
+      "relation": "适宜环境",
+      "target": "condition:温暖潮湿"
+    },
+    {
+      "id": "e0469",
+      "source": "disease:柑橘黄龙病",
+      "relation": "适宜环境",
+      "target": "condition:低温阴雨"
+    },
+    {
+      "id": "e0470",
+      "source": "disease:柑橘炭疽病",
+      "relation": "危害作物",
+      "target": "crop:柑橘"
+    },
+    {
+      "id": "e0471",
+      "source": "disease:柑橘炭疽病",
+      "relation": "适宜环境",
+      "target": "condition:光照不足"
+    },
+    {
+      "id": "e0472",
+      "source": "disease:柑橘炭疽病",
+      "relation": "适宜环境",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0473",
+      "source": "crop:茶树",
+      "relation": "高发条件",
+      "target": "condition:光照不足"
+    },
+    {
+      "id": "e0474",
+      "source": "crop:茶树",
+      "relation": "典型症状",
+      "target": "symptom:褐色斑点"
+    },
+    {
+      "id": "e0475",
+      "source": "crop:茶树",
+      "relation": "高发条件",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0476",
+      "source": "crop:茶树",
+      "relation": "典型症状",
+      "target": "symptom:叶片卷曲"
+    },
+    {
+      "id": "e0477",
+      "source": "crop:茶树",
+      "relation": "推荐药剂",
+      "target": "pesticide:甲基硫菌灵"
+    },
+    {
+      "id": "e0478",
+      "source": "crop:茶树",
+      "relation": "推荐药剂",
+      "target": "pesticide:井冈霉素"
+    },
+    {
+      "id": "e0479",
+      "source": "crop:茶树",
+      "relation": "推荐药剂",
+      "target": "pesticide:烯酰吗啉"
+    },
+    {
+      "id": "e0480",
+      "source": "disease:茶饼病",
+      "relation": "危害作物",
+      "target": "crop:茶树"
+    },
+    {
+      "id": "e0481",
+      "source": "disease:茶饼病",
+      "relation": "适宜环境",
+      "target": "condition:温暖潮湿"
+    },
+    {
+      "id": "e0482",
+      "source": "disease:茶饼病",
+      "relation": "适宜环境",
+      "target": "condition:低温阴雨"
+    },
+    {
+      "id": "e0483",
+      "source": "disease:茶炭疽病",
+      "relation": "危害作物",
+      "target": "crop:茶树"
+    },
+    {
+      "id": "e0484",
+      "source": "disease:茶炭疽病",
+      "relation": "适宜环境",
+      "target": "condition:光照不足"
+    },
+    {
+      "id": "e0485",
+      "source": "disease:茶炭疽病",
+      "relation": "适宜环境",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0486",
+      "source": "disease:茶轮斑病",
+      "relation": "危害作物",
+      "target": "crop:茶树"
+    },
+    {
+      "id": "e0487",
+      "source": "disease:茶轮斑病",
+      "relation": "适宜环境",
+      "target": "condition:伤口较多"
+    },
+    {
+      "id": "e0488",
+      "source": "disease:茶轮斑病",
+      "relation": "适宜环境",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0489",
+      "source": "crop:油菜",
+      "relation": "高发条件",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0490",
+      "source": "crop:油菜",
+      "relation": "典型症状",
+      "target": "symptom:根系腐烂"
+    },
+    {
+      "id": "e0491",
+      "source": "crop:油菜",
+      "relation": "高发条件",
+      "target": "condition:田间积水"
+    },
+    {
+      "id": "e0492",
+      "source": "crop:油菜",
+      "relation": "典型症状",
+      "target": "symptom:叶片穿孔"
+    },
+    {
+      "id": "e0493",
+      "source": "crop:油菜",
+      "relation": "推荐药剂",
+      "target": "pesticide:咪鲜胺"
+    },
+    {
+      "id": "e0494",
+      "source": "crop:油菜",
+      "relation": "推荐药剂",
+      "target": "pesticide:春雷霉素"
+    },
+    {
+      "id": "e0495",
+      "source": "crop:油菜",
+      "relation": "推荐药剂",
+      "target": "pesticide:代森锰锌"
+    },
+    {
+      "id": "e0496",
+      "source": "disease:油菜菌核病",
+      "relation": "危害作物",
+      "target": "crop:油菜"
+    },
+    {
+      "id": "e0497",
+      "source": "disease:油菜菌核病",
+      "relation": "适宜环境",
+      "target": "condition:光照不足"
+    },
+    {
+      "id": "e0498",
+      "source": "disease:油菜菌核病",
+      "relation": "适宜环境",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0499",
+      "source": "disease:油菜霜霉病",
+      "relation": "危害作物",
+      "target": "crop:油菜"
+    },
+    {
+      "id": "e0500",
+      "source": "disease:油菜霜霉病",
+      "relation": "适宜环境",
+      "target": "condition:伤口较多"
+    },
+    {
+      "id": "e0501",
+      "source": "disease:油菜霜霉病",
+      "relation": "适宜环境",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0502",
+      "source": "disease:油菜黑胫病",
+      "relation": "危害作物",
+      "target": "crop:油菜"
+    },
+    {
+      "id": "e0503",
+      "source": "disease:油菜黑胫病",
+      "relation": "适宜环境",
+      "target": "condition:湿度骤变"
+    },
+    {
+      "id": "e0504",
+      "source": "disease:油菜黑胫病",
+      "relation": "适宜环境",
+      "target": "condition:通风不良"
+    },
+    {
+      "id": "e0505",
+      "source": "crop:马铃薯",
+      "relation": "高发条件",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0506",
+      "source": "crop:马铃薯",
+      "relation": "典型症状",
+      "target": "symptom:生长矮化"
+    },
+    {
+      "id": "e0507",
+      "source": "crop:马铃薯",
+      "relation": "高发条件",
+      "target": "condition:温暖潮湿"
+    },
+    {
+      "id": "e0508",
+      "source": "crop:马铃薯",
+      "relation": "典型症状",
+      "target": "symptom:叶片疱疹状突起"
+    },
+    {
+      "id": "e0509",
+      "source": "crop:马铃薯",
+      "relation": "推荐药剂",
+      "target": "pesticide:氟啶胺"
+    },
+    {
+      "id": "e0510",
+      "source": "crop:马铃薯",
+      "relation": "推荐药剂",
+      "target": "pesticide:苯醚甲环唑"
+    },
+    {
+      "id": "e0511",
+      "source": "crop:马铃薯",
+      "relation": "推荐药剂",
+      "target": "pesticide:异菌脲"
+    },
+    {
+      "id": "e0512",
+      "source": "disease:马铃薯晚疫病",
+      "relation": "危害作物",
+      "target": "crop:马铃薯"
+    },
+    {
+      "id": "e0513",
+      "source": "disease:马铃薯晚疫病",
+      "relation": "适宜环境",
+      "target": "condition:伤口较多"
+    },
+    {
+      "id": "e0514",
+      "source": "disease:马铃薯晚疫病",
+      "relation": "适宜环境",
+      "target": "condition:种植过密"
+    },
+    {
+      "id": "e0515",
+      "source": "disease:马铃薯早疫病",
+      "relation": "危害作物",
+      "target": "crop:马铃薯"
+    },
+    {
+      "id": "e0516",
+      "source": "disease:马铃薯早疫病",
+      "relation": "适宜环境",
+      "target": "condition:湿度骤变"
+    },
+    {
+      "id": "e0517",
+      "source": "disease:马铃薯早疫病",
+      "relation": "适宜环境",
+      "target": "condition:通风不良"
+    },
+    {
+      "id": "e0518",
+      "source": "disease:马铃薯环腐病",
+      "relation": "危害作物",
+      "target": "crop:马铃薯"
+    },
+    {
+      "id": "e0519",
+      "source": "disease:马铃薯环腐病",
+      "relation": "适宜环境",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0520",
+      "source": "disease:马铃薯环腐病",
+      "relation": "适宜环境",
+      "target": "condition:田间积水"
+    },
+    {
+      "id": "e0521",
+      "source": "crop:大豆",
+      "relation": "高发条件",
+      "target": "condition:土壤偏酸"
+    },
+    {
+      "id": "e0522",
+      "source": "crop:大豆",
+      "relation": "典型症状",
+      "target": "symptom:落花落果"
+    },
+    {
+      "id": "e0523",
+      "source": "crop:大豆",
+      "relation": "高发条件",
+      "target": "condition:湿度骤变"
+    },
+    {
+      "id": "e0524",
+      "source": "crop:大豆",
+      "relation": "典型症状",
+      "target": "symptom:灰白色霉层"
+    },
+    {
+      "id": "e0525",
+      "source": "crop:大豆",
+      "relation": "推荐药剂",
+      "target": "pesticide:稻瘟灵"
+    },
+    {
+      "id": "e0526",
+      "source": "crop:大豆",
+      "relation": "推荐药剂",
+      "target": "pesticide:嘧菌酯"
+    },
+    {
+      "id": "e0527",
+      "source": "crop:大豆",
+      "relation": "推荐药剂",
+      "target": "pesticide:多菌灵"
+    },
+    {
+      "id": "e0528",
+      "source": "disease:大豆锈病",
+      "relation": "危害作物",
+      "target": "crop:大豆"
+    },
+    {
+      "id": "e0529",
+      "source": "disease:大豆锈病",
+      "relation": "适宜环境",
+      "target": "condition:湿度骤变"
+    },
+    {
+      "id": "e0530",
+      "source": "disease:大豆锈病",
+      "relation": "适宜环境",
+      "target": "condition:通风不良"
+    },
+    {
+      "id": "e0531",
+      "source": "disease:大豆炭疽病",
+      "relation": "危害作物",
+      "target": "crop:大豆"
+    },
+    {
+      "id": "e0532",
+      "source": "disease:大豆炭疽病",
+      "relation": "适宜环境",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0533",
+      "source": "disease:大豆炭疽病",
+      "relation": "适宜环境",
+      "target": "condition:田间积水"
+    },
+    {
+      "id": "e0534",
+      "source": "disease:大豆根腐病",
+      "relation": "危害作物",
+      "target": "crop:大豆"
+    },
+    {
+      "id": "e0535",
+      "source": "disease:大豆根腐病",
+      "relation": "适宜环境",
+      "target": "condition:低温阴雨"
+    },
+    {
+      "id": "e0536",
+      "source": "disease:大豆根腐病",
+      "relation": "适宜环境",
+      "target": "condition:土壤偏酸"
+    },
+    {
+      "id": "e0537",
+      "source": "crop:草莓",
+      "relation": "高发条件",
+      "target": "condition:光照不足"
+    },
+    {
+      "id": "e0538",
+      "source": "crop:草莓",
+      "relation": "典型症状",
+      "target": "symptom:白色粉状霉层"
+    },
+    {
+      "id": "e0539",
+      "source": "crop:草莓",
+      "relation": "高发条件",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0540",
+      "source": "crop:草莓",
+      "relation": "典型症状",
+      "target": "symptom:果实轮纹斑"
+    },
+    {
+      "id": "e0541",
+      "source": "crop:草莓",
+      "relation": "推荐药剂",
+      "target": "pesticide:叶枯唑"
+    },
+    {
+      "id": "e0542",
+      "source": "crop:草莓",
+      "relation": "推荐药剂",
+      "target": "pesticide:甲霜灵"
+    },
+    {
+      "id": "e0543",
+      "source": "crop:草莓",
+      "relation": "推荐药剂",
+      "target": "pesticide:氟硅唑"
+    },
+    {
+      "id": "e0544",
+      "source": "disease:草莓白粉病",
+      "relation": "危害作物",
+      "target": "crop:草莓"
+    },
+    {
+      "id": "e0545",
+      "source": "disease:草莓白粉病",
+      "relation": "适宜环境",
+      "target": "condition:高温高湿"
+    },
+    {
+      "id": "e0546",
+      "source": "disease:草莓白粉病",
+      "relation": "适宜环境",
+      "target": "condition:田间积水"
+    },
+    {
+      "id": "e0547",
+      "source": "disease:草莓灰霉病",
+      "relation": "危害作物",
+      "target": "crop:草莓"
+    },
+    {
+      "id": "e0548",
+      "source": "disease:草莓灰霉病",
+      "relation": "适宜环境",
+      "target": "condition:低温阴雨"
+    },
+    {
+      "id": "e0549",
+      "source": "disease:草莓灰霉病",
+      "relation": "适宜环境",
+      "target": "condition:土壤偏酸"
+    },
+    {
+      "id": "e0550",
+      "source": "disease:草莓炭疽病",
+      "relation": "危害作物",
+      "target": "crop:草莓"
+    },
+    {
+      "id": "e0551",
+      "source": "disease:草莓炭疽病",
+      "relation": "适宜环境",
+      "target": "condition:氮肥过量"
+    },
+    {
+      "id": "e0552",
+      "source": "disease:草莓炭疽病",
+      "relation": "适宜环境",
+      "target": "condition:连续重茬"
+    },
+    {
+      "id": "e0553",
+      "source": "pest:灰飞虱",
+      "relation": "推荐药剂",
+      "target": "pesticide:吡虫啉"
+    },
+    {
+      "id": "e0554",
+      "source": "pest:灰飞虱",
+      "relation": "推荐药剂",
+      "target": "pesticide:啶虫脒"
+    },
+    {
+      "id": "e0555",
+      "source": "pest:灰飞虱",
+      "relation": "推荐药剂",
+      "target": "pesticide:乙基多杀菌素"
+    },
+    {
+      "id": "e0556",
+      "source": "pest:烟粉虱",
+      "relation": "推荐药剂",
+      "target": "pesticide:烯啶虫胺"
+    },
+    {
+      "id": "e0557",
+      "source": "pest:烟粉虱",
+      "relation": "推荐药剂",
+      "target": "pesticide:阿维菌素"
+    },
+    {
+      "id": "e0558",
+      "source": "pest:烟粉虱",
+      "relation": "推荐药剂",
+      "target": "pesticide:氟啶虫胺腈"
+    },
+    {
+      "id": "e0559",
+      "source": "pest:柑橘木虱",
+      "relation": "推荐药剂",
+      "target": "pesticide:高效氯氟氰菊酯"
+    },
+    {
+      "id": "e0560",
+      "source": "pest:柑橘木虱",
+      "relation": "推荐药剂",
+      "target": "pesticide:螺虫乙酯"
+    },
+    {
+      "id": "e0561",
+      "source": "pest:柑橘木虱",
+      "relation": "推荐药剂",
+      "target": "pesticide:吡虫啉"
+    },
+    {
+      "id": "e0562",
+      "source": "pest:稻纵卷叶螟",
+      "relation": "推荐药剂",
+      "target": "pesticide:乙基多杀菌素"
+    },
+    {
+      "id": "e0563",
+      "source": "pest:稻纵卷叶螟",
+      "relation": "推荐药剂",
+      "target": "pesticide:苏云金杆菌"
+    },
+    {
+      "id": "e0564",
+      "source": "pest:稻纵卷叶螟",
+      "relation": "推荐药剂",
+      "target": "pesticide:烯啶虫胺"
+    },
+    {
+      "id": "e0565",
+      "source": "pest:二化螟",
+      "relation": "推荐药剂",
+      "target": "pesticide:氟啶虫胺腈"
+    },
+    {
+      "id": "e0566",
+      "source": "pest:二化螟",
+      "relation": "推荐药剂",
+      "target": "pesticide:噻嗪酮"
+    },
+    {
+      "id": "e0567",
+      "source": "pest:二化螟",
+      "relation": "推荐药剂",
+      "target": "pesticide:高效氯氟氰菊酯"
+    },
+    {
+      "id": "e0568",
+      "source": "pest:小麦蚜虫",
+      "relation": "推荐药剂",
+      "target": "pesticide:吡虫啉"
+    },
+    {
+      "id": "e0569",
+      "source": "pest:小麦蚜虫",
+      "relation": "推荐药剂",
+      "target": "pesticide:啶虫脒"
+    },
+    {
+      "id": "e0570",
+      "source": "pest:小麦蚜虫",
+      "relation": "推荐药剂",
+      "target": "pesticide:乙基多杀菌素"
+    },
+    {
+      "id": "e0571",
+      "source": "pest:玉米螟",
+      "relation": "推荐药剂",
+      "target": "pesticide:烯啶虫胺"
+    },
+    {
+      "id": "e0572",
+      "source": "pest:玉米螟",
+      "relation": "推荐药剂",
+      "target": "pesticide:阿维菌素"
+    },
+    {
+      "id": "e0573",
+      "source": "pest:玉米螟",
+      "relation": "推荐药剂",
+      "target": "pesticide:氟啶虫胺腈"
+    },
+    {
+      "id": "e0574",
+      "source": "pest:棉铃虫",
+      "relation": "推荐药剂",
+      "target": "pesticide:高效氯氟氰菊酯"
+    },
+    {
+      "id": "e0575",
+      "source": "pest:棉铃虫",
+      "relation": "推荐药剂",
+      "target": "pesticide:螺虫乙酯"
+    },
+    {
+      "id": "e0576",
+      "source": "pest:棉铃虫",
+      "relation": "推荐药剂",
+      "target": "pesticide:吡虫啉"
+    },
+    {
+      "id": "e0577",
+      "source": "pest:黄瓜蚜虫",
+      "relation": "推荐药剂",
+      "target": "pesticide:乙基多杀菌素"
+    },
+    {
+      "id": "e0578",
+      "source": "pest:黄瓜蚜虫",
+      "relation": "推荐药剂",
+      "target": "pesticide:苏云金杆菌"
+    },
+    {
+      "id": "e0579",
+      "source": "pest:黄瓜蚜虫",
+      "relation": "推荐药剂",
+      "target": "pesticide:烯啶虫胺"
+    },
+    {
+      "id": "e0580",
+      "source": "pest:柑橘红蜘蛛",
+      "relation": "推荐药剂",
+      "target": "pesticide:氟啶虫胺腈"
+    },
+    {
+      "id": "e0581",
+      "source": "pest:柑橘红蜘蛛",
+      "relation": "推荐药剂",
+      "target": "pesticide:噻嗪酮"
+    },
+    {
+      "id": "e0582",
+      "source": "pest:柑橘红蜘蛛",
+      "relation": "推荐药剂",
+      "target": "pesticide:高效氯氟氰菊酯"
+    },
+    {
+      "id": "e0583",
+      "source": "pest:茶小绿叶蝉",
+      "relation": "推荐药剂",
+      "target": "pesticide:吡虫啉"
+    },
+    {
+      "id": "e0584",
+      "source": "pest:茶小绿叶蝉",
+      "relation": "推荐药剂",
+      "target": "pesticide:啶虫脒"
+    },
+    {
+      "id": "e0585",
+      "source": "pest:茶小绿叶蝉",
+      "relation": "推荐药剂",
+      "target": "pesticide:乙基多杀菌素"
+    },
+    {
+      "id": "e0586",
+      "source": "pest:茶尺蠖",
+      "relation": "推荐药剂",
+      "target": "pesticide:烯啶虫胺"
+    },
+    {
+      "id": "e0587",
+      "source": "pest:茶尺蠖",
+      "relation": "推荐药剂",
+      "target": "pesticide:阿维菌素"
+    },
+    {
+      "id": "e0588",
+      "source": "pest:茶尺蠖",
+      "relation": "推荐药剂",
+      "target": "pesticide:氟啶虫胺腈"
+    },
+    {
+      "id": "e0589",
+      "source": "pest:油菜蚜虫",
+      "relation": "推荐药剂",
+      "target": "pesticide:高效氯氟氰菊酯"
+    },
+    {
+      "id": "e0590",
+      "source": "pest:油菜蚜虫",
+      "relation": "推荐药剂",
+      "target": "pesticide:螺虫乙酯"
+    },
+    {
+      "id": "e0591",
+      "source": "pest:油菜蚜虫",
+      "relation": "推荐药剂",
+      "target": "pesticide:吡虫啉"
+    },
+    {
+      "id": "e0592",
+      "source": "pest:马铃薯蚜虫",
+      "relation": "推荐药剂",
+      "target": "pesticide:乙基多杀菌素"
+    },
+    {
+      "id": "e0593",
+      "source": "pest:马铃薯蚜虫",
+      "relation": "推荐药剂",
+      "target": "pesticide:苏云金杆菌"
+    },
+    {
+      "id": "e0594",
+      "source": "pest:马铃薯蚜虫",
+      "relation": "推荐药剂",
+      "target": "pesticide:烯啶虫胺"
+    },
+    {
+      "id": "e0595",
+      "source": "pest:大豆食心虫",
+      "relation": "推荐药剂",
+      "target": "pesticide:氟啶虫胺腈"
+    },
+    {
+      "id": "e0596",
+      "source": "pest:大豆食心虫",
+      "relation": "推荐药剂",
+      "target": "pesticide:噻嗪酮"
+    },
+    {
+      "id": "e0597",
+      "source": "pest:大豆食心虫",
+      "relation": "推荐药剂",
+      "target": "pesticide:高效氯氟氰菊酯"
+    },
+    {
+      "id": "e0598",
+      "source": "pest:草莓蓟马",
+      "relation": "推荐药剂",
+      "target": "pesticide:吡虫啉"
+    },
+    {
+      "id": "e0599",
+      "source": "pest:草莓蓟马",
+      "relation": "推荐药剂",
+      "target": "pesticide:啶虫脒"
+    },
+    {
+      "id": "e0600",
+      "source": "pest:草莓蓟马",
+      "relation": "推荐药剂",
+      "target": "pesticide:乙基多杀菌素"
+    },
+    {
+      "id": "e0601",
+      "source": "pest:斜纹夜蛾",
+      "relation": "推荐药剂",
+      "target": "pesticide:烯啶虫胺"
+    },
+    {
+      "id": "e0602",
+      "source": "pest:斜纹夜蛾",
+      "relation": "推荐药剂",
+      "target": "pesticide:阿维菌素"
+    },
+    {
+      "id": "e0603",
+      "source": "pest:斜纹夜蛾",
+      "relation": "推荐药剂",
+      "target": "pesticide:氟啶虫胺腈"
+    },
+    {
+      "id": "e0604",
+      "source": "pest:草地贪夜蛾",
+      "relation": "推荐药剂",
+      "target": "pesticide:高效氯氟氰菊酯"
+    },
+    {
+      "id": "e0605",
+      "source": "pest:草地贪夜蛾",
+      "relation": "推荐药剂",
+      "target": "pesticide:螺虫乙酯"
+    },
+    {
+      "id": "e0606",
+      "source": "pest:草地贪夜蛾",
+      "relation": "推荐药剂",
+      "target": "pesticide:吡虫啉"
+    }
+  ]
+}

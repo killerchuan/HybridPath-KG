@@ -1,0 +1,4793 @@
+{
+  "name": "AgriPath-KG-Bench v1",
+  "version": "1.0",
+  "seed": 20261220,
+  "description": "Controlled, fully synthetic Chinese multi-relation KG path-search benchmark.",
+  "schemas": [
+    {
+      "id": "S01",
+      "start_type": "crop",
+      "relations": [
+        "易感病害",
+        "推荐药剂"
+      ],
+      "templates": [
+        "{s}容易感染哪些病害，这些病害推荐使用什么药剂？",
+        "针对{s}的易感病害，通常可以使用哪些防治药剂？",
+        "{s}可能发生的病害需要用到哪些推荐药剂？"
+      ]
+    },
+    {
+      "id": "S02",
+      "start_type": "crop",
+      "relations": [
+        "易感病害",
+        "典型症状"
+      ],
+      "templates": [
+        "{s}容易感染的病害通常表现出哪些典型症状？",
+        "{s}的易感病害会出现哪些症状表现？",
+        "如果{s}感染了易感病害，常见症状是什么？"
+      ]
+    },
+    {
+      "id": "S03",
+      "start_type": "crop",
+      "relations": [
+        "易感病害",
+        "高发条件"
+      ],
+      "templates": [
+        "{s}容易感染的病害在哪些高发条件下容易发生？",
+        "哪些环境条件会促使{s}的易感病害发生？",
+        "{s}的易感病害通常与哪些高发条件有关？"
+      ]
+    },
+    {
+      "id": "S04",
+      "start_type": "crop",
+      "relations": [
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "templates": [
+        "{s}容易感染的病害推荐使用哪些药剂，这些药剂属于什么类别？",
+        "防治{s}易感病害的推荐药剂属于哪些药剂类别？",
+        "针对{s}的易感病害，所用推荐药剂可以归入哪些类别？"
+      ]
+    },
+    {
+      "id": "S05",
+      "start_type": "disease",
+      "relations": [
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "templates": [
+        "防治{s}的推荐药剂属于哪些药剂类别？",
+        "{s}的推荐防治药剂可以归为哪些类别？",
+        "针对{s}推荐使用的药剂，其所属药剂类别是什么？"
+      ]
+    },
+    {
+      "id": "S06",
+      "start_type": "disease",
+      "relations": [
+        "传播媒介",
+        "危害作物"
+      ],
+      "templates": [
+        "{s}通过什么传播媒介扩散，这些媒介又会危害哪些作物？",
+        "哪种传播媒介可以传播{s}，它主要危害什么作物？",
+        "{s}的传播媒介及其危害作物分别是什么？"
+      ]
+    },
+    {
+      "id": "S07",
+      "start_type": "disease",
+      "relations": [
+        "传播媒介",
+        "危害作物",
+        "易感病害"
+      ],
+      "templates": [
+        "{s}的传播媒介所危害的作物，还容易感染哪些病害？",
+        "由传播媒介扩散的{s}，其媒介危害的作物还可能感染哪些易感病害？",
+        "{s}经传播媒介危害作物后，这些作物还有哪些易感病害？"
+      ]
+    },
+    {
+      "id": "S08",
+      "start_type": "pest",
+      "relations": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "templates": [
+        "{s}危害哪些作物，这些作物容易感染的病害推荐使用什么药剂？",
+        "针对{s}所危害作物的易感病害，通常推荐哪些药剂？",
+        "{s}危害的作物感染病害后，推荐使用哪些药剂？"
+      ]
+    },
+    {
+      "id": "S09",
+      "start_type": "pest",
+      "relations": [
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "templates": [
+        "{s}危害的作物容易感染哪些病害，这些病害有哪些典型症状？",
+        "{s}所危害作物的易感病害通常表现出哪些症状？",
+        "作物受到{s}危害后容易感染病害，其典型症状是什么？"
+      ]
+    },
+    {
+      "id": "S10",
+      "start_type": "pest",
+      "relations": [
+        "危害作物",
+        "易感病害",
+        "高发条件"
+      ],
+      "templates": [
+        "{s}危害的作物容易感染的病害，在哪些高发条件下容易发生？",
+        "{s}所危害作物的易感病害与哪些环境条件有关？",
+        "受{s}危害的作物感染病害后，哪些高发条件会促使其发生？"
+      ]
+    },
+    {
+      "id": "S11",
+      "start_type": "pest",
+      "relations": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "templates": [
+        "{s}危害的作物容易感染的病害，其推荐药剂都属于哪些药剂类别？",
+        "沿害虫{s}的危害对象推理：受害作物易感病害的推荐药剂可归入哪些类别？",
+        "{s}所危害作物的易感病害需用推荐药剂，这些药剂属于什么类别？"
+      ]
+    },
+    {
+      "id": "S12",
+      "start_type": "disease",
+      "relations": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "templates": [
+        "{s}的传播媒介危害的作物容易感染的病害，推荐使用哪些药剂？",
+        "由{s}的传播媒介继续推理：其危害作物的易感病害可用哪些推荐药剂？",
+        "{s}经传播媒介危害的作物发生易感病害后，推荐用什么药剂？"
+      ]
+    },
+    {
+      "id": "S13",
+      "start_type": "disease",
+      "relations": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "templates": [
+        "{s}的传播媒介危害的作物容易感染的病害，有哪些典型症状？",
+        "沿{s}的传播媒介与危害作物继续推理：受害作物的易感病害有哪些症状？",
+        "{s}经传播媒介危害的作物发生易感病害后，通常表现为何种症状？"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "S01-TR01",
+      "split": "train",
+      "schema_id": "S01",
+      "question": "黄瓜容易感染哪些病害，这些病害推荐使用什么药剂？",
+      "source": "crop:黄瓜",
+      "target": "pesticide:中生菌素",
+      "path": [
+        "e0013",
+        "e0118"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S01-TR02",
+      "split": "train",
+      "schema_id": "S01",
+      "question": "针对黄瓜的易感病害，通常可以使用哪些防治药剂？",
+      "source": "crop:黄瓜",
+      "target": "pesticide:井冈霉素",
+      "path": [
+        "e0014",
+        "e0123"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S01-TR03",
+      "split": "train",
+      "schema_id": "S01",
+      "question": "黄瓜可能发生的病害需要用到哪些推荐药剂？",
+      "source": "crop:黄瓜",
+      "target": "pesticide:霜脲氰",
+      "path": [
+        "e0014",
+        "e0124"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S01-TR04",
+      "split": "train",
+      "schema_id": "S01",
+      "question": "水稻容易感染哪些病害，这些病害推荐使用什么药剂？",
+      "source": "crop:水稻",
+      "target": "pesticide:苏云金杆菌",
+      "path": [
+        "e0003",
+        "e0054"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S01-CA01",
+      "split": "calibration",
+      "schema_id": "S01",
+      "question": "大豆容易感染哪些病害，这些病害推荐使用什么药剂？",
+      "source": "crop:大豆",
+      "target": "pesticide:代森锰锌",
+      "path": [
+        "e0033",
+        "e0238"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S01-CA02",
+      "split": "calibration",
+      "schema_id": "S01",
+      "question": "针对大豆的易感病害，通常可以使用哪些防治药剂？",
+      "source": "crop:大豆",
+      "target": "pesticide:稻瘟灵",
+      "path": [
+        "e0031",
+        "e0226"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S01-TE01",
+      "split": "test",
+      "schema_id": "S01",
+      "question": "番茄容易感染哪些病害，这些病害推荐使用什么药剂？",
+      "source": "crop:番茄",
+      "target": "pesticide:甲基硫菌灵",
+      "path": [
+        "e0011",
+        "e0105"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S01-TE02",
+      "split": "test",
+      "schema_id": "S01",
+      "question": "针对油菜的易感病害，通常可以使用哪些防治药剂？",
+      "source": "crop:油菜",
+      "target": "pesticide:甲霜灵",
+      "path": [
+        "e0027",
+        "e0203"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S01-TE03",
+      "split": "test",
+      "schema_id": "S01",
+      "question": "小麦可能发生的病害需要用到哪些推荐药剂？",
+      "source": "crop:小麦",
+      "target": "pesticide:吡唑醚菌酯",
+      "path": [
+        "e0005",
+        "e0067"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S01-TE04",
+      "split": "test",
+      "schema_id": "S01",
+      "question": "玉米容易感染哪些病害，这些病害推荐使用什么药剂？",
+      "source": "crop:玉米",
+      "target": "pesticide:氟硅唑",
+      "path": [
+        "e0007",
+        "e0080"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S01-TE05",
+      "split": "test",
+      "schema_id": "S01",
+      "question": "针对马铃薯的易感病害，通常可以使用哪些防治药剂？",
+      "source": "crop:马铃薯",
+      "target": "pesticide:氟啶胺",
+      "path": [
+        "e0029",
+        "e0215"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S01-TE06",
+      "split": "test",
+      "schema_id": "S01",
+      "question": "大豆可能发生的病害需要用到哪些推荐药剂？",
+      "source": "crop:大豆",
+      "target": "pesticide:苯醚甲环唑",
+      "path": [
+        "e0032",
+        "e0232"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S01-TE07",
+      "split": "test",
+      "schema_id": "S01",
+      "question": "柑橘容易感染哪些病害，这些病害推荐使用什么药剂？",
+      "source": "crop:柑橘",
+      "target": "pesticide:噻菌铜",
+      "path": [
+        "e0019",
+        "e0153"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S01-TE08",
+      "split": "test",
+      "schema_id": "S01",
+      "question": "针对番茄的易感病害，通常可以使用哪些防治药剂？",
+      "source": "crop:番茄",
+      "target": "pesticide:乙基多杀菌素",
+      "path": [
+        "e0012",
+        "e0111"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S01-TE09",
+      "split": "test",
+      "schema_id": "S01",
+      "question": "黄瓜可能发生的病害需要用到哪些推荐药剂？",
+      "source": "crop:黄瓜",
+      "target": "pesticide:乙烯菌核利",
+      "path": [
+        "e0015",
+        "e0130"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S01-TE10",
+      "split": "test",
+      "schema_id": "S01",
+      "question": "辣椒容易感染哪些病害，这些病害推荐使用什么药剂？",
+      "source": "crop:辣椒",
+      "target": "pesticide:叶枯唑",
+      "path": [
+        "e0017",
+        "e0142"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S01-TE11",
+      "split": "test",
+      "schema_id": "S01",
+      "question": "针对番茄的易感病害，通常可以使用哪些防治药剂？",
+      "source": "crop:番茄",
+      "target": "pesticide:叶枯唑",
+      "path": [
+        "e0010",
+        "e0098"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S01-TE12",
+      "split": "test",
+      "schema_id": "S01",
+      "question": "茶树可能发生的病害需要用到哪些推荐药剂？",
+      "source": "crop:茶树",
+      "target": "pesticide:春雷霉素",
+      "path": [
+        "e0023",
+        "e0178"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S02-TR01",
+      "split": "train",
+      "schema_id": "S02",
+      "question": "小麦容易感染的病害通常表现出哪些典型症状？",
+      "source": "crop:小麦",
+      "target": "symptom:灰白色霉层",
+      "path": [
+        "e0005",
+        "e0063"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S02-TR02",
+      "split": "train",
+      "schema_id": "S02",
+      "question": "大豆的易感病害会出现哪些症状表现？",
+      "source": "crop:大豆",
+      "target": "symptom:叶片卷曲",
+      "path": [
+        "e0031",
+        "e0222"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S02-TR03",
+      "split": "train",
+      "schema_id": "S02",
+      "question": "如果大豆感染了易感病害，常见症状是什么？",
+      "source": "crop:大豆",
+      "target": "symptom:籽粒变色",
+      "path": [
+        "e0032",
+        "e0229"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S02-TR04",
+      "split": "train",
+      "schema_id": "S02",
+      "question": "油菜容易感染的病害通常表现出哪些典型症状？",
+      "source": "crop:油菜",
+      "target": "symptom:穗颈褐变",
+      "path": [
+        "e0027",
+        "e0199"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S02-CA01",
+      "split": "calibration",
+      "schema_id": "S02",
+      "question": "番茄容易感染的病害通常表现出哪些典型症状？",
+      "source": "crop:番茄",
+      "target": "symptom:植株萎蔫",
+      "path": [
+        "e0012",
+        "e0106"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S02-CA02",
+      "split": "calibration",
+      "schema_id": "S02",
+      "question": "辣椒的易感病害会出现哪些症状表现？",
+      "source": "crop:辣椒",
+      "target": "symptom:生长矮化",
+      "path": [
+        "e0017",
+        "e0138"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S02-TE01",
+      "split": "test",
+      "schema_id": "S02",
+      "question": "油菜容易感染的病害通常表现出哪些典型症状？",
+      "source": "crop:油菜",
+      "target": "symptom:果实轮纹斑",
+      "path": [
+        "e0027",
+        "e0198"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S02-TE02",
+      "split": "test",
+      "schema_id": "S02",
+      "question": "马铃薯的易感病害会出现哪些症状表现？",
+      "source": "crop:马铃薯",
+      "target": "symptom:褐色斑点",
+      "path": [
+        "e0030",
+        "e0216"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S02-TE03",
+      "split": "test",
+      "schema_id": "S02",
+      "question": "如果大豆感染了易感病害，常见症状是什么？",
+      "source": "crop:大豆",
+      "target": "symptom:叶片穿孔",
+      "path": [
+        "e0031",
+        "e0223"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S02-TE04",
+      "split": "test",
+      "schema_id": "S02",
+      "question": "水稻容易感染的病害通常表现出哪些典型症状？",
+      "source": "crop:水稻",
+      "target": "symptom:叶片黄化",
+      "path": [
+        "e0001",
+        "e0037"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S02-TE05",
+      "split": "test",
+      "schema_id": "S02",
+      "question": "油菜的易感病害会出现哪些症状表现？",
+      "source": "crop:油菜",
+      "target": "symptom:叶缘焦枯",
+      "path": [
+        "e0026",
+        "e0193"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S02-TE06",
+      "split": "test",
+      "schema_id": "S02",
+      "question": "如果黄瓜感染了易感病害，常见症状是什么？",
+      "source": "crop:黄瓜",
+      "target": "symptom:叶缘焦枯",
+      "path": [
+        "e0013",
+        "e0113"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S02-TE07",
+      "split": "test",
+      "schema_id": "S02",
+      "question": "草莓容易感染的病害通常表现出哪些典型症状？",
+      "source": "crop:草莓",
+      "target": "symptom:黑色霉层",
+      "path": [
+        "e0034",
+        "e0241"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S02-TE08",
+      "split": "test",
+      "schema_id": "S02",
+      "question": "玉米的易感病害会出现哪些症状表现？",
+      "source": "crop:玉米",
+      "target": "symptom:分蘖增多",
+      "path": [
+        "e0009",
+        "e0087"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S02-TE09",
+      "split": "test",
+      "schema_id": "S02",
+      "question": "如果草莓感染了易感病害，常见症状是什么？",
+      "source": "crop:草莓",
+      "target": "symptom:果实软腐",
+      "path": [
+        "e0035",
+        "e0247"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S02-TE10",
+      "split": "test",
+      "schema_id": "S02",
+      "question": "草莓容易感染的病害通常表现出哪些典型症状？",
+      "source": "crop:草莓",
+      "target": "symptom:整株枯死",
+      "path": [
+        "e0034",
+        "e0240"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S02-TE11",
+      "split": "test",
+      "schema_id": "S02",
+      "question": "油菜的易感病害会出现哪些症状表现？",
+      "source": "crop:油菜",
+      "target": "symptom:植株萎蔫",
+      "path": [
+        "e0025",
+        "e0187"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S02-TE12",
+      "split": "test",
+      "schema_id": "S02",
+      "question": "如果大豆感染了易感病害，常见症状是什么？",
+      "source": "crop:大豆",
+      "target": "symptom:果实畸形",
+      "path": [
+        "e0033",
+        "e0235"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S03-TR01",
+      "split": "train",
+      "schema_id": "S03",
+      "question": "玉米容易感染的病害在哪些高发条件下容易发生？",
+      "source": "crop:玉米",
+      "target": "condition:连续重茬",
+      "path": [
+        "e0008",
+        "e0083"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S03-TR02",
+      "split": "train",
+      "schema_id": "S03",
+      "question": "哪些环境条件会促使黄瓜的易感病害发生？",
+      "source": "crop:黄瓜",
+      "target": "condition:田间积水",
+      "path": [
+        "e0015",
+        "e0128"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S03-TR03",
+      "split": "train",
+      "schema_id": "S03",
+      "question": "番茄的易感病害通常与哪些高发条件有关？",
+      "source": "crop:番茄",
+      "target": "condition:光照不足",
+      "path": [
+        "e0010",
+        "e0096"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S03-TR04",
+      "split": "train",
+      "schema_id": "S03",
+      "question": "茶树容易感染的病害在哪些高发条件下容易发生？",
+      "source": "crop:茶树",
+      "target": "condition:湿度骤变",
+      "path": [
+        "e0024",
+        "e0182"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S03-CA01",
+      "split": "calibration",
+      "schema_id": "S03",
+      "question": "辣椒容易感染的病害在哪些高发条件下容易发生？",
+      "source": "crop:辣椒",
+      "target": "condition:土壤偏酸",
+      "path": [
+        "e0016",
+        "e0134"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S03-CA02",
+      "split": "calibration",
+      "schema_id": "S03",
+      "question": "哪些环境条件会促使玉米的易感病害发生？",
+      "source": "crop:玉米",
+      "target": "condition:土壤偏酸",
+      "path": [
+        "e0007",
+        "e0077"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S03-TE01",
+      "split": "test",
+      "schema_id": "S03",
+      "question": "柑橘容易感染的病害在哪些高发条件下容易发生？",
+      "source": "crop:柑橘",
+      "target": "condition:土壤偏酸",
+      "path": [
+        "e0019",
+        "e0151"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S03-TE02",
+      "split": "test",
+      "schema_id": "S03",
+      "question": "哪些环境条件会促使番茄的易感病害发生？",
+      "source": "crop:番茄",
+      "target": "condition:氮肥过量",
+      "path": [
+        "e0012",
+        "e0109"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S03-TE03",
+      "split": "test",
+      "schema_id": "S03",
+      "question": "小麦的易感病害通常与哪些高发条件有关？",
+      "source": "crop:小麦",
+      "target": "condition:土壤偏酸",
+      "path": [
+        "e0004",
+        "e0059"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S03-TE04",
+      "split": "test",
+      "schema_id": "S03",
+      "question": "水稻容易感染的病害在哪些高发条件下容易发生？",
+      "source": "crop:水稻",
+      "target": "condition:氮肥过量",
+      "path": [
+        "e0003",
+        "e0051"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S03-TE05",
+      "split": "test",
+      "schema_id": "S03",
+      "question": "哪些环境条件会促使水稻的易感病害发生？",
+      "source": "crop:水稻",
+      "target": "condition:种植过密",
+      "path": [
+        "e0001",
+        "e0040"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S03-TE06",
+      "split": "test",
+      "schema_id": "S03",
+      "question": "小麦的易感病害通常与哪些高发条件有关？",
+      "source": "crop:小麦",
+      "target": "condition:温暖潮湿",
+      "path": [
+        "e0006",
+        "e0071"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S03-TE07",
+      "split": "test",
+      "schema_id": "S03",
+      "question": "黄瓜容易感染的病害在哪些高发条件下容易发生？",
+      "source": "crop:黄瓜",
+      "target": "condition:通风不良",
+      "path": [
+        "e0014",
+        "e0122"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S03-TE08",
+      "split": "test",
+      "schema_id": "S03",
+      "question": "哪些环境条件会促使玉米的易感病害发生？",
+      "source": "crop:玉米",
+      "target": "condition:湿度骤变",
+      "path": [
+        "e0009",
+        "e0090"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S03-TE09",
+      "split": "test",
+      "schema_id": "S03",
+      "question": "大豆的易感病害通常与哪些高发条件有关？",
+      "source": "crop:大豆",
+      "target": "condition:温暖潮湿",
+      "path": [
+        "e0033",
+        "e0236"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S03-TE10",
+      "split": "test",
+      "schema_id": "S03",
+      "question": "茶树容易感染的病害在哪些高发条件下容易发生？",
+      "source": "crop:茶树",
+      "target": "condition:光照不足",
+      "path": [
+        "e0022",
+        "e0170"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S03-TE11",
+      "split": "test",
+      "schema_id": "S03",
+      "question": "哪些环境条件会促使黄瓜的易感病害发生？",
+      "source": "crop:黄瓜",
+      "target": "condition:高温高湿",
+      "path": [
+        "e0013",
+        "e0115"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S03-TE12",
+      "split": "test",
+      "schema_id": "S03",
+      "question": "番茄的易感病害通常与哪些高发条件有关？",
+      "source": "crop:番茄",
+      "target": "condition:高温高湿",
+      "path": [
+        "e0010",
+        "e0097"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S04-TR01",
+      "split": "train",
+      "schema_id": "S04",
+      "question": "马铃薯容易感染的病害推荐使用哪些药剂，这些药剂属于什么类别？",
+      "source": "crop:马铃薯",
+      "target": "class:吡啶胺类",
+      "path": [
+        "e0029",
+        "e0215",
+        "e0286"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S04-TR02",
+      "split": "train",
+      "schema_id": "S04",
+      "question": "防治玉米易感病害的推荐药剂属于哪些药剂类别？",
+      "source": "crop:玉米",
+      "target": "class:昆虫生长调节剂类",
+      "path": [
+        "e0009",
+        "e0092",
+        "e0295"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S04-TR03",
+      "split": "train",
+      "schema_id": "S04",
+      "question": "针对柑橘的易感病害，所用推荐药剂可以归入哪些类别？",
+      "source": "crop:柑橘",
+      "target": "class:昆虫生长调节剂类",
+      "path": [
+        "e0020",
+        "e0159",
+        "e0295"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S04-TR04",
+      "split": "train",
+      "schema_id": "S04",
+      "question": "茶树容易感染的病害推荐使用哪些药剂，这些药剂属于什么类别？",
+      "source": "crop:茶树",
+      "target": "class:吡啶胺类",
+      "path": [
+        "e0022",
+        "e0172",
+        "e0286"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S04-CA01",
+      "split": "calibration",
+      "schema_id": "S04",
+      "question": "辣椒容易感染的病害推荐使用哪些药剂，这些药剂属于什么类别？",
+      "source": "crop:辣椒",
+      "target": "class:杂环类",
+      "path": [
+        "e0017",
+        "e0142",
+        "e0262"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S04-CA02",
+      "split": "calibration",
+      "schema_id": "S04",
+      "question": "防治番茄易感病害的推荐药剂属于哪些药剂类别？",
+      "source": "crop:番茄",
+      "target": "class:生物源杀虫剂",
+      "path": [
+        "e0012",
+        "e0111",
+        "e0294"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S04-TE01",
+      "split": "test",
+      "schema_id": "S04",
+      "question": "水稻容易感染的病害推荐使用哪些药剂，这些药剂属于什么类别？",
+      "source": "crop:水稻",
+      "target": "class:酰胺类",
+      "path": [
+        "e0001",
+        "e0042",
+        "e0270"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S04-TE02",
+      "split": "test",
+      "schema_id": "S04",
+      "question": "防治草莓易感病害的推荐药剂属于哪些药剂类别？",
+      "source": "crop:草莓",
+      "target": "class:农用抗生素类",
+      "path": [
+        "e0036",
+        "e0256",
+        "e0264"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S04-TE03",
+      "split": "test",
+      "schema_id": "S04",
+      "question": "针对茶树的易感病害，所用推荐药剂可以归入哪些类别？",
+      "source": "crop:茶树",
+      "target": "class:三唑类",
+      "path": [
+        "e0022",
+        "e0173",
+        "e0267"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S04-TE04",
+      "split": "test",
+      "schema_id": "S04",
+      "question": "马铃薯容易感染的病害推荐使用哪些药剂，这些药剂属于什么类别？",
+      "source": "crop:马铃薯",
+      "target": "class:三唑类",
+      "path": [
+        "e0030",
+        "e0220",
+        "e0282"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S04-TE05",
+      "split": "test",
+      "schema_id": "S04",
+      "question": "防治番茄易感病害的推荐药剂属于哪些药剂类别？",
+      "source": "crop:番茄",
+      "target": "class:苯并咪唑类",
+      "path": [
+        "e0011",
+        "e0105",
+        "e0280"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S04-TE06",
+      "split": "test",
+      "schema_id": "S04",
+      "question": "针对大豆的易感病害，所用推荐药剂可以归入哪些类别？",
+      "source": "crop:大豆",
+      "target": "class:酰胺类",
+      "path": [
+        "e0031",
+        "e0227",
+        "e0270"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S04-TE07",
+      "split": "test",
+      "schema_id": "S04",
+      "question": "茶树容易感染的病害推荐使用哪些药剂，这些药剂属于什么类别？",
+      "source": "crop:茶树",
+      "target": "class:农用抗生素类",
+      "path": [
+        "e0023",
+        "e0178",
+        "e0263"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S04-TE08",
+      "split": "test",
+      "schema_id": "S04",
+      "question": "防治玉米易感病害的推荐药剂属于哪些药剂类别？",
+      "source": "crop:玉米",
+      "target": "class:其他类",
+      "path": [
+        "e0007",
+        "e0079",
+        "e0271"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S04-TE09",
+      "split": "test",
+      "schema_id": "S04",
+      "question": "针对大豆的易感病害，所用推荐药剂可以归入哪些类别？",
+      "source": "crop:大豆",
+      "target": "class:三唑类",
+      "path": [
+        "e0032",
+        "e0232",
+        "e0266"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S04-TE10",
+      "split": "test",
+      "schema_id": "S04",
+      "question": "水稻容易感染的病害推荐使用哪些药剂，这些药剂属于什么类别？",
+      "source": "crop:水稻",
+      "target": "class:二甲酰亚胺类",
+      "path": [
+        "e0002",
+        "e0048",
+        "e0277"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S04-TE11",
+      "split": "test",
+      "schema_id": "S04",
+      "question": "防治大豆易感病害的推荐药剂属于哪些药剂类别？",
+      "source": "crop:大豆",
+      "target": "class:二硫代氨基甲酸酯类",
+      "path": [
+        "e0033",
+        "e0238",
+        "e0273"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S04-TE12",
+      "split": "test",
+      "schema_id": "S04",
+      "question": "针对黄瓜的易感病害，所用推荐药剂可以归入哪些类别？",
+      "source": "crop:黄瓜",
+      "target": "class:咪唑类",
+      "path": [
+        "e0013",
+        "e0117",
+        "e0283"
+      ],
+      "relation_sequence": [
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S05-TR01",
+      "split": "train",
+      "schema_id": "S05",
+      "question": "防治茶饼病的推荐药剂属于哪些药剂类别？",
+      "source": "disease:茶饼病",
+      "target": "class:三唑类",
+      "path": [
+        "e0173",
+        "e0267"
+      ],
+      "relation_sequence": [
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S05-TR02",
+      "split": "train",
+      "schema_id": "S05",
+      "question": "马铃薯晚疫病的推荐防治药剂可以归为哪些类别？",
+      "source": "disease:马铃薯晚疫病",
+      "target": "class:苯并咪唑类",
+      "path": [
+        "e0209",
+        "e0279"
+      ],
+      "relation_sequence": [
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S05-TR03",
+      "split": "train",
+      "schema_id": "S05",
+      "question": "针对番茄早疫病推荐使用的药剂，其所属药剂类别是什么？",
+      "source": "disease:番茄早疫病",
+      "target": "class:苯并咪唑类",
+      "path": [
+        "e0105",
+        "e0280"
+      ],
+      "relation_sequence": [
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S05-TR04",
+      "split": "train",
+      "schema_id": "S05",
+      "question": "防治柑橘黄龙病的推荐药剂属于哪些药剂类别？",
+      "source": "disease:柑橘黄龙病",
+      "target": "class:新烟碱类",
+      "path": [
+        "e0160",
+        "e0288"
+      ],
+      "relation_sequence": [
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S05-CA01",
+      "split": "calibration",
+      "schema_id": "S05",
+      "question": "防治柑橘溃疡病的推荐药剂属于哪些药剂类别？",
+      "source": "disease:柑橘溃疡病",
+      "target": "class:二甲酰亚胺类",
+      "path": [
+        "e0154",
+        "e0276"
+      ],
+      "relation_sequence": [
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S05-CA02",
+      "split": "calibration",
+      "schema_id": "S05",
+      "question": "黄瓜白粉病的推荐防治药剂可以归为哪些类别？",
+      "source": "disease:黄瓜白粉病",
+      "target": "class:其他类",
+      "path": [
+        "e0124",
+        "e0271"
+      ],
+      "relation_sequence": [
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S05-TE01",
+      "split": "test",
+      "schema_id": "S05",
+      "question": "防治草莓炭疽病的推荐药剂属于哪些药剂类别？",
+      "source": "disease:草莓炭疽病",
+      "target": "class:农用抗生素类",
+      "path": [
+        "e0256",
+        "e0264"
+      ],
+      "relation_sequence": [
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S05-TE02",
+      "split": "test",
+      "schema_id": "S05",
+      "question": "辣椒炭疽病的推荐防治药剂可以归为哪些类别？",
+      "source": "disease:辣椒炭疽病",
+      "target": "class:杂环类",
+      "path": [
+        "e0142",
+        "e0262"
+      ],
+      "relation_sequence": [
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S05-TE03",
+      "split": "test",
+      "schema_id": "S05",
+      "question": "针对玉米大斑病推荐使用的药剂，其所属药剂类别是什么？",
+      "source": "disease:玉米大斑病",
+      "target": "class:其他类",
+      "path": [
+        "e0079",
+        "e0271"
+      ],
+      "relation_sequence": [
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S05-TE04",
+      "split": "test",
+      "schema_id": "S05",
+      "question": "防治小麦丛矮病的推荐药剂属于哪些药剂类别？",
+      "source": "disease:小麦丛矮病",
+      "target": "class:亚砜亚胺类",
+      "path": [
+        "e0073",
+        "e0296"
+      ],
+      "relation_sequence": [
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S05-TE05",
+      "split": "test",
+      "schema_id": "S05",
+      "question": "小麦赤霉病的推荐防治药剂可以归为哪些类别？",
+      "source": "disease:小麦赤霉病",
+      "target": "class:甲氧基丙烯酸酯类",
+      "path": [
+        "e0067",
+        "e0268"
+      ],
+      "relation_sequence": [
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S05-TE06",
+      "split": "test",
+      "schema_id": "S05",
+      "question": "针对辣椒病毒病推荐使用的药剂，其所属药剂类别是什么？",
+      "source": "disease:辣椒病毒病",
+      "target": "class:三唑类",
+      "path": [
+        "e0147",
+        "e0258"
+      ],
+      "relation_sequence": [
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S05-TE07",
+      "split": "test",
+      "schema_id": "S05",
+      "question": "防治草莓炭疽病的推荐药剂属于哪些药剂类别？",
+      "source": "disease:草莓炭疽病",
+      "target": "class:取代苯类",
+      "path": [
+        "e0257",
+        "e0275"
+      ],
+      "relation_sequence": [
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S05-TE08",
+      "split": "test",
+      "schema_id": "S05",
+      "question": "水稻条纹叶枯病的推荐防治药剂可以归为哪些类别？",
+      "source": "disease:水稻条纹叶枯病",
+      "target": "class:生物源杀虫剂",
+      "path": [
+        "e0053",
+        "e0294"
+      ],
+      "relation_sequence": [
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S05-TE09",
+      "split": "test",
+      "schema_id": "S05",
+      "question": "针对稻瘟病推荐使用的药剂，其所属药剂类别是什么？",
+      "source": "disease:稻瘟病",
+      "target": "class:酰胺类",
+      "path": [
+        "e0042",
+        "e0270"
+      ],
+      "relation_sequence": [
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S05-TE10",
+      "split": "test",
+      "schema_id": "S05",
+      "question": "防治茶轮斑病的推荐药剂属于哪些药剂类别？",
+      "source": "disease:茶轮斑病",
+      "target": "class:酰胺类",
+      "path": [
+        "e0184",
+        "e0270"
+      ],
+      "relation_sequence": [
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S05-TE11",
+      "split": "test",
+      "schema_id": "S05",
+      "question": "油菜菌核病的推荐防治药剂可以归为哪些类别？",
+      "source": "disease:油菜菌核病",
+      "target": "class:二甲酰亚胺类",
+      "path": [
+        "e0190",
+        "e0277"
+      ],
+      "relation_sequence": [
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S05-TE12",
+      "split": "test",
+      "schema_id": "S05",
+      "question": "针对小麦赤霉病推荐使用的药剂，其所属药剂类别是什么？",
+      "source": "disease:小麦赤霉病",
+      "target": "class:其他类",
+      "path": [
+        "e0066",
+        "e0287"
+      ],
+      "relation_sequence": [
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S06-TR01",
+      "split": "train",
+      "schema_id": "S06",
+      "question": "小麦丛矮病通过什么传播媒介扩散，这些媒介又会危害哪些作物？",
+      "source": "disease:小麦丛矮病",
+      "target": "crop:水稻",
+      "path": [
+        "e0074",
+        "e0298"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S06-TR02",
+      "split": "train",
+      "schema_id": "S06",
+      "question": "哪种传播媒介可以传播玉米粗缩病，它主要危害什么作物？",
+      "source": "disease:玉米粗缩病",
+      "target": "crop:小麦",
+      "path": [
+        "e0093",
+        "e0299"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S06-TR03",
+      "split": "train",
+      "schema_id": "S06",
+      "question": "番茄黄化曲叶病毒病的传播媒介及其危害作物分别是什么？",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "target": "crop:番茄",
+      "path": [
+        "e0112",
+        "e0303"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S06-TR04",
+      "split": "train",
+      "schema_id": "S06",
+      "question": "小麦丛矮病通过什么传播媒介扩散，这些媒介又会危害哪些作物？",
+      "source": "disease:小麦丛矮病",
+      "target": "crop:小麦",
+      "path": [
+        "e0074",
+        "e0299"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S06-CA01",
+      "split": "calibration",
+      "schema_id": "S06",
+      "question": "玉米粗缩病通过什么传播媒介扩散，这些媒介又会危害哪些作物？",
+      "source": "disease:玉米粗缩病",
+      "target": "crop:水稻",
+      "path": [
+        "e0093",
+        "e0298"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S06-CA02",
+      "split": "calibration",
+      "schema_id": "S06",
+      "question": "哪种传播媒介可以传播水稻条纹叶枯病，它主要危害什么作物？",
+      "source": "disease:水稻条纹叶枯病",
+      "target": "crop:小麦",
+      "path": [
+        "e0055",
+        "e0299"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S06-TE01",
+      "split": "test",
+      "schema_id": "S06",
+      "question": "番茄黄化曲叶病毒病通过什么传播媒介扩散，这些媒介又会危害哪些作物？",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "target": "crop:辣椒",
+      "path": [
+        "e0112",
+        "e0305"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S06-TE02",
+      "split": "test",
+      "schema_id": "S06",
+      "question": "哪种传播媒介可以传播小麦丛矮病，它主要危害什么作物？",
+      "source": "disease:小麦丛矮病",
+      "target": "crop:玉米",
+      "path": [
+        "e0074",
+        "e0300"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S06-TE03",
+      "split": "test",
+      "schema_id": "S06",
+      "question": "玉米粗缩病的传播媒介及其危害作物分别是什么？",
+      "source": "disease:玉米粗缩病",
+      "target": "crop:玉米",
+      "path": [
+        "e0093",
+        "e0300"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S06-TE04",
+      "split": "test",
+      "schema_id": "S06",
+      "question": "水稻条纹叶枯病通过什么传播媒介扩散，这些媒介又会危害哪些作物？",
+      "source": "disease:水稻条纹叶枯病",
+      "target": "crop:水稻",
+      "path": [
+        "e0055",
+        "e0298"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S06-TE05",
+      "split": "test",
+      "schema_id": "S06",
+      "question": "哪种传播媒介可以传播柑橘黄龙病，它主要危害什么作物？",
+      "source": "disease:柑橘黄龙病",
+      "target": "crop:柑橘",
+      "path": [
+        "e0161",
+        "e0308"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物"
+      ],
+      "hop_count": 2,
+      "template_index": 1
+    },
+    {
+      "id": "S06-TE06",
+      "split": "test",
+      "schema_id": "S06",
+      "question": "番茄黄化曲叶病毒病的传播媒介及其危害作物分别是什么？",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "target": "crop:黄瓜",
+      "path": [
+        "e0112",
+        "e0304"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物"
+      ],
+      "hop_count": 2,
+      "template_index": 2
+    },
+    {
+      "id": "S06-TE07",
+      "split": "test",
+      "schema_id": "S06",
+      "question": "水稻条纹叶枯病通过什么传播媒介扩散，这些媒介又会危害哪些作物？",
+      "source": "disease:水稻条纹叶枯病",
+      "target": "crop:玉米",
+      "path": [
+        "e0055",
+        "e0300"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物"
+      ],
+      "hop_count": 2,
+      "template_index": 0
+    },
+    {
+      "id": "S07-TR01",
+      "split": "train",
+      "schema_id": "S07",
+      "question": "柑橘黄龙病的传播媒介所危害的作物，还容易感染哪些病害？",
+      "source": "disease:柑橘黄龙病",
+      "target": "disease:柑橘炭疽病",
+      "path": [
+        "e0161",
+        "e0308",
+        "e0021"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S07-TR02",
+      "split": "train",
+      "schema_id": "S07",
+      "question": "由传播媒介扩散的小麦丛矮病，其媒介危害的作物还可能感染哪些易感病害？",
+      "source": "disease:小麦丛矮病",
+      "target": "disease:水稻纹枯病",
+      "path": [
+        "e0074",
+        "e0298",
+        "e0002"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S07-TR03",
+      "split": "train",
+      "schema_id": "S07",
+      "question": "玉米粗缩病经传播媒介危害作物后，这些作物还有哪些易感病害？",
+      "source": "disease:玉米粗缩病",
+      "target": "disease:玉米大斑病",
+      "path": [
+        "e0093",
+        "e0300",
+        "e0007"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S07-TR04",
+      "split": "train",
+      "schema_id": "S07",
+      "question": "玉米粗缩病的传播媒介所危害的作物，还容易感染哪些病害？",
+      "source": "disease:玉米粗缩病",
+      "target": "disease:水稻条纹叶枯病",
+      "path": [
+        "e0093",
+        "e0298",
+        "e0003"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S07-CA01",
+      "split": "calibration",
+      "schema_id": "S07",
+      "question": "番茄黄化曲叶病毒病的传播媒介所危害的作物，还容易感染哪些病害？",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "target": "disease:番茄晚疫病",
+      "path": [
+        "e0112",
+        "e0303",
+        "e0010"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S07-CA02",
+      "split": "calibration",
+      "schema_id": "S07",
+      "question": "由传播媒介扩散的水稻条纹叶枯病，其媒介危害的作物还可能感染哪些易感病害？",
+      "source": "disease:水稻条纹叶枯病",
+      "target": "disease:玉米大斑病",
+      "path": [
+        "e0055",
+        "e0300",
+        "e0007"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S07-TE01",
+      "split": "test",
+      "schema_id": "S07",
+      "question": "小麦丛矮病的传播媒介所危害的作物，还容易感染哪些病害？",
+      "source": "disease:小麦丛矮病",
+      "target": "disease:水稻条纹叶枯病",
+      "path": [
+        "e0074",
+        "e0298",
+        "e0003"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S07-TE02",
+      "split": "test",
+      "schema_id": "S07",
+      "question": "由传播媒介扩散的玉米粗缩病，其媒介危害的作物还可能感染哪些易感病害？",
+      "source": "disease:玉米粗缩病",
+      "target": "disease:玉米小斑病",
+      "path": [
+        "e0093",
+        "e0300",
+        "e0008"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S07-TE03",
+      "split": "test",
+      "schema_id": "S07",
+      "question": "小麦丛矮病经传播媒介危害作物后，这些作物还有哪些易感病害？",
+      "source": "disease:小麦丛矮病",
+      "target": "disease:玉米大斑病",
+      "path": [
+        "e0074",
+        "e0300",
+        "e0007"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S07-TE04",
+      "split": "test",
+      "schema_id": "S07",
+      "question": "番茄黄化曲叶病毒病的传播媒介所危害的作物，还容易感染哪些病害？",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "target": "disease:辣椒病毒病",
+      "path": [
+        "e0112",
+        "e0305",
+        "e0018"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S07-TE05",
+      "split": "test",
+      "schema_id": "S07",
+      "question": "由传播媒介扩散的玉米粗缩病，其媒介危害的作物还可能感染哪些易感病害？",
+      "source": "disease:玉米粗缩病",
+      "target": "disease:小麦锈病",
+      "path": [
+        "e0093",
+        "e0299",
+        "e0004"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S07-TE06",
+      "split": "test",
+      "schema_id": "S07",
+      "question": "番茄黄化曲叶病毒病经传播媒介危害作物后，这些作物还有哪些易感病害？",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "target": "disease:番茄早疫病",
+      "path": [
+        "e0112",
+        "e0303",
+        "e0011"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S07-TE07",
+      "split": "test",
+      "schema_id": "S07",
+      "question": "玉米粗缩病的传播媒介所危害的作物，还容易感染哪些病害？",
+      "source": "disease:玉米粗缩病",
+      "target": "disease:水稻纹枯病",
+      "path": [
+        "e0093",
+        "e0298",
+        "e0002"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S07-TE08",
+      "split": "test",
+      "schema_id": "S07",
+      "question": "由传播媒介扩散的水稻条纹叶枯病，其媒介危害的作物还可能感染哪些易感病害？",
+      "source": "disease:水稻条纹叶枯病",
+      "target": "disease:小麦丛矮病",
+      "path": [
+        "e0055",
+        "e0299",
+        "e0006"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S07-TE09",
+      "split": "test",
+      "schema_id": "S07",
+      "question": "水稻条纹叶枯病经传播媒介危害作物后，这些作物还有哪些易感病害？",
+      "source": "disease:水稻条纹叶枯病",
+      "target": "disease:水稻纹枯病",
+      "path": [
+        "e0055",
+        "e0298",
+        "e0002"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S07-TE10",
+      "split": "test",
+      "schema_id": "S07",
+      "question": "水稻条纹叶枯病的传播媒介所危害的作物，还容易感染哪些病害？",
+      "source": "disease:水稻条纹叶枯病",
+      "target": "disease:小麦赤霉病",
+      "path": [
+        "e0055",
+        "e0299",
+        "e0005"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S07-TE11",
+      "split": "test",
+      "schema_id": "S07",
+      "question": "由传播媒介扩散的柑橘黄龙病，其媒介危害的作物还可能感染哪些易感病害？",
+      "source": "disease:柑橘黄龙病",
+      "target": "disease:柑橘溃疡病",
+      "path": [
+        "e0161",
+        "e0308",
+        "e0019"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S07-TE12",
+      "split": "test",
+      "schema_id": "S07",
+      "question": "玉米粗缩病经传播媒介危害作物后，这些作物还有哪些易感病害？",
+      "source": "disease:玉米粗缩病",
+      "target": "disease:小麦赤霉病",
+      "path": [
+        "e0093",
+        "e0299",
+        "e0005"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S08-TR01",
+      "split": "train",
+      "schema_id": "S08",
+      "question": "斜纹夜蛾危害哪些作物，这些作物容易感染的病害推荐使用什么药剂？",
+      "source": "pest:斜纹夜蛾",
+      "target": "pesticide:啶酰菌胺",
+      "path": [
+        "e0354",
+        "e0016",
+        "e0136"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S08-TR02",
+      "split": "train",
+      "schema_id": "S08",
+      "question": "针对草地贪夜蛾所危害作物的易感病害，通常推荐哪些药剂？",
+      "source": "pest:草地贪夜蛾",
+      "target": "pesticide:高效氯氟氰菊酯",
+      "path": [
+        "e0358",
+        "e0009",
+        "e0091"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S08-TR03",
+      "split": "train",
+      "schema_id": "S08",
+      "question": "油菜蚜虫危害的作物感染病害后，推荐使用哪些药剂？",
+      "source": "pest:油菜蚜虫",
+      "target": "pesticide:噻菌铜",
+      "path": [
+        "e0341",
+        "e0026",
+        "e0197"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S08-TR04",
+      "split": "train",
+      "schema_id": "S08",
+      "question": "小麦蚜虫危害哪些作物，这些作物容易感染的病害推荐使用什么药剂？",
+      "source": "pest:小麦蚜虫",
+      "target": "pesticide:辛菌胺",
+      "path": [
+        "e0317",
+        "e0005",
+        "e0066"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S08-CA01",
+      "split": "calibration",
+      "schema_id": "S08",
+      "question": "斜纹夜蛾危害哪些作物，这些作物容易感染的病害推荐使用什么药剂？",
+      "source": "pest:斜纹夜蛾",
+      "target": "pesticide:叶枯唑",
+      "path": [
+        "e0354",
+        "e0017",
+        "e0142"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S08-CA02",
+      "split": "calibration",
+      "schema_id": "S08",
+      "question": "针对草莓蓟马所危害作物的易感病害，通常推荐哪些药剂？",
+      "source": "pest:草莓蓟马",
+      "target": "pesticide:吡唑醚菌酯",
+      "path": [
+        "e0350",
+        "e0035",
+        "e0251"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S08-TE01",
+      "split": "test",
+      "schema_id": "S08",
+      "question": "柑橘木虱危害哪些作物，这些作物容易感染的病害推荐使用什么药剂？",
+      "source": "pest:柑橘木虱",
+      "target": "pesticide:螺虫乙酯",
+      "path": [
+        "e0308",
+        "e0020",
+        "e0159"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S08-TE02",
+      "split": "test",
+      "schema_id": "S08",
+      "question": "针对油菜蚜虫所危害作物的易感病害，通常推荐哪些药剂？",
+      "source": "pest:油菜蚜虫",
+      "target": "pesticide:腐霉利",
+      "path": [
+        "e0341",
+        "e0025",
+        "e0190"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S08-TE03",
+      "split": "test",
+      "schema_id": "S08",
+      "question": "斜纹夜蛾危害的作物感染病害后，推荐使用哪些药剂？",
+      "source": "pest:斜纹夜蛾",
+      "target": "pesticide:吡唑醚菌酯",
+      "path": [
+        "e0355",
+        "e0035",
+        "e0251"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S08-TE04",
+      "split": "test",
+      "schema_id": "S08",
+      "question": "稻纵卷叶螟危害哪些作物，这些作物容易感染的病害推荐使用什么药剂？",
+      "source": "pest:稻纵卷叶螟",
+      "target": "pesticide:烯酰吗啉",
+      "path": [
+        "e0311",
+        "e0001",
+        "e0042"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S08-TE05",
+      "split": "test",
+      "schema_id": "S08",
+      "question": "针对斜纹夜蛾所危害作物的易感病害，通常推荐哪些药剂？",
+      "source": "pest:斜纹夜蛾",
+      "target": "pesticide:三环唑",
+      "path": [
+        "e0354",
+        "e0018",
+        "e0147"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S08-TE06",
+      "split": "test",
+      "schema_id": "S08",
+      "question": "棉铃虫危害的作物感染病害后，推荐使用哪些药剂？",
+      "source": "pest:棉铃虫",
+      "target": "pesticide:嘧菌酯",
+      "path": [
+        "e0325",
+        "e0018",
+        "e0148"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S08-TE07",
+      "split": "test",
+      "schema_id": "S08",
+      "question": "黄瓜蚜虫危害哪些作物，这些作物容易感染的病害推荐使用什么药剂？",
+      "source": "pest:黄瓜蚜虫",
+      "target": "pesticide:戊唑醇",
+      "path": [
+        "e0329",
+        "e0015",
+        "e0129"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S08-TE08",
+      "split": "test",
+      "schema_id": "S08",
+      "question": "针对斜纹夜蛾所危害作物的易感病害，通常推荐哪些药剂？",
+      "source": "pest:斜纹夜蛾",
+      "target": "pesticide:甲基硫菌灵",
+      "path": [
+        "e0353",
+        "e0011",
+        "e0105"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S08-TE09",
+      "split": "test",
+      "schema_id": "S08",
+      "question": "柑橘木虱危害的作物感染病害后，推荐使用哪些药剂？",
+      "source": "pest:柑橘木虱",
+      "target": "pesticide:井冈霉素",
+      "path": [
+        "e0308",
+        "e0021",
+        "e0167"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S08-TE10",
+      "split": "test",
+      "schema_id": "S08",
+      "question": "灰飞虱危害哪些作物，这些作物容易感染的病害推荐使用什么药剂？",
+      "source": "pest:灰飞虱",
+      "target": "pesticide:噻呋酰胺",
+      "path": [
+        "e0299",
+        "e0004",
+        "e0061"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S08-TE11",
+      "split": "test",
+      "schema_id": "S08",
+      "question": "针对烟粉虱所危害作物的易感病害，通常推荐哪些药剂？",
+      "source": "pest:烟粉虱",
+      "target": "pesticide:代森锰锌",
+      "path": [
+        "e0303",
+        "e0010",
+        "e0099"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S08-TE12",
+      "split": "test",
+      "schema_id": "S08",
+      "question": "灰飞虱危害的作物感染病害后，推荐使用哪些药剂？",
+      "source": "pest:灰飞虱",
+      "target": "pesticide:烯酰吗啉",
+      "path": [
+        "e0298",
+        "e0001",
+        "e0042"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S09-TR01",
+      "split": "train",
+      "schema_id": "S09",
+      "question": "小麦蚜虫危害的作物容易感染哪些病害，这些病害有哪些典型症状？",
+      "source": "pest:小麦蚜虫",
+      "target": "symptom:灰白色霉层",
+      "path": [
+        "e0317",
+        "e0005",
+        "e0063"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S09-TR02",
+      "split": "train",
+      "schema_id": "S09",
+      "question": "稻纵卷叶螟所危害作物的易感病害通常表现出哪些症状？",
+      "source": "pest:稻纵卷叶螟",
+      "target": "symptom:果实轮纹斑",
+      "path": [
+        "e0311",
+        "e0003",
+        "e0049"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S09-TR03",
+      "split": "train",
+      "schema_id": "S09",
+      "question": "作物受到茶尺蠖危害后容易感染病害，其典型症状是什么？",
+      "source": "pest:茶尺蠖",
+      "target": "symptom:整株枯死",
+      "path": [
+        "e0338",
+        "e0023",
+        "e0175"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S09-TR04",
+      "split": "train",
+      "schema_id": "S09",
+      "question": "斜纹夜蛾危害的作物容易感染哪些病害，这些病害有哪些典型症状？",
+      "source": "pest:斜纹夜蛾",
+      "target": "symptom:水渍状病斑",
+      "path": [
+        "e0353",
+        "e0011",
+        "e0100"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S09-CA01",
+      "split": "calibration",
+      "schema_id": "S09",
+      "question": "斜纹夜蛾危害的作物容易感染哪些病害，这些病害有哪些典型症状？",
+      "source": "pest:斜纹夜蛾",
+      "target": "symptom:叶脉间褪绿",
+      "path": [
+        "e0353",
+        "e0012",
+        "e0107"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S09-CA02",
+      "split": "calibration",
+      "schema_id": "S09",
+      "question": "马铃薯蚜虫所危害作物的易感病害通常表现出哪些症状？",
+      "source": "pest:马铃薯蚜虫",
+      "target": "symptom:叶片疱疹状突起",
+      "path": [
+        "e0344",
+        "e0029",
+        "e0210"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S09-TE01",
+      "split": "test",
+      "schema_id": "S09",
+      "question": "油菜蚜虫危害的作物容易感染哪些病害，这些病害有哪些典型症状？",
+      "source": "pest:油菜蚜虫",
+      "target": "symptom:叶片黄化",
+      "path": [
+        "e0341",
+        "e0025",
+        "e0186"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S09-TE02",
+      "split": "test",
+      "schema_id": "S09",
+      "question": "灰飞虱所危害作物的易感病害通常表现出哪些症状？",
+      "source": "pest:灰飞虱",
+      "target": "symptom:叶缘焦枯",
+      "path": [
+        "e0298",
+        "e0002",
+        "e0044"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S09-TE03",
+      "split": "test",
+      "schema_id": "S09",
+      "question": "作物受到烟粉虱危害后容易感染病害，其典型症状是什么？",
+      "source": "pest:烟粉虱",
+      "target": "symptom:流胶溃疡",
+      "path": [
+        "e0304",
+        "e0013",
+        "e0114"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S09-TE04",
+      "split": "test",
+      "schema_id": "S09",
+      "question": "灰飞虱危害的作物容易感染哪些病害，这些病害有哪些典型症状？",
+      "source": "pest:灰飞虱",
+      "target": "symptom:生长矮化",
+      "path": [
+        "e0299",
+        "e0004",
+        "e0056"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S09-TE05",
+      "split": "test",
+      "schema_id": "S09",
+      "question": "斜纹夜蛾所危害作物的易感病害通常表现出哪些症状？",
+      "source": "pest:斜纹夜蛾",
+      "target": "symptom:黑色霉层",
+      "path": [
+        "e0355",
+        "e0034",
+        "e0241"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S09-TE06",
+      "split": "test",
+      "schema_id": "S09",
+      "question": "作物受到斜纹夜蛾危害后容易感染病害，其典型症状是什么？",
+      "source": "pest:斜纹夜蛾",
+      "target": "symptom:灰白色霉层",
+      "path": [
+        "e0354",
+        "e0016",
+        "e0131"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S09-TE07",
+      "split": "test",
+      "schema_id": "S09",
+      "question": "草莓蓟马危害的作物容易感染哪些病害，这些病害有哪些典型症状？",
+      "source": "pest:草莓蓟马",
+      "target": "symptom:水渍状病斑",
+      "path": [
+        "e0350",
+        "e0035",
+        "e0246"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S09-TE08",
+      "split": "test",
+      "schema_id": "S09",
+      "question": "柑橘木虱所危害作物的易感病害通常表现出哪些症状？",
+      "source": "pest:柑橘木虱",
+      "target": "symptom:褐色斑点",
+      "path": [
+        "e0308",
+        "e0019",
+        "e0150"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S09-TE09",
+      "split": "test",
+      "schema_id": "S09",
+      "question": "作物受到二化螟危害后容易感染病害，其典型症状是什么？",
+      "source": "pest:二化螟",
+      "target": "symptom:叶片黄化",
+      "path": [
+        "e0314",
+        "e0001",
+        "e0037"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S09-TE10",
+      "split": "test",
+      "schema_id": "S09",
+      "question": "大豆食心虫危害的作物容易感染哪些病害，这些病害有哪些典型症状？",
+      "source": "pest:大豆食心虫",
+      "target": "symptom:茎秆褐变",
+      "path": [
+        "e0347",
+        "e0032",
+        "e0228"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S09-TE11",
+      "split": "test",
+      "schema_id": "S09",
+      "question": "大豆食心虫所危害作物的易感病害通常表现出哪些症状？",
+      "source": "pest:大豆食心虫",
+      "target": "symptom:籽粒变色",
+      "path": [
+        "e0347",
+        "e0032",
+        "e0229"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S09-TE12",
+      "split": "test",
+      "schema_id": "S09",
+      "question": "作物受到茶小绿叶蝉危害后容易感染病害，其典型症状是什么？",
+      "source": "pest:茶小绿叶蝉",
+      "target": "symptom:整株枯死",
+      "path": [
+        "e0335",
+        "e0023",
+        "e0175"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S10-TR01",
+      "split": "train",
+      "schema_id": "S10",
+      "question": "茶小绿叶蝉危害的作物容易感染的病害，在哪些高发条件下容易发生？",
+      "source": "pest:茶小绿叶蝉",
+      "target": "condition:光照不足",
+      "path": [
+        "e0335",
+        "e0022",
+        "e0170"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S10-TR02",
+      "split": "train",
+      "schema_id": "S10",
+      "question": "棉铃虫所危害作物的易感病害与哪些环境条件有关？",
+      "source": "pest:棉铃虫",
+      "target": "condition:湿度骤变",
+      "path": [
+        "e0326",
+        "e0009",
+        "e0090"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S10-TR03",
+      "split": "train",
+      "schema_id": "S10",
+      "question": "受柑橘木虱危害的作物感染病害后，哪些高发条件会促使其发生？",
+      "source": "pest:柑橘木虱",
+      "target": "condition:湿度骤变",
+      "path": [
+        "e0308",
+        "e0021",
+        "e0165"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S10-TR04",
+      "split": "train",
+      "schema_id": "S10",
+      "question": "烟粉虱危害的作物容易感染的病害，在哪些高发条件下容易发生？",
+      "source": "pest:烟粉虱",
+      "target": "condition:通风不良",
+      "path": [
+        "e0305",
+        "e0017",
+        "e0139"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S10-CA01",
+      "split": "calibration",
+      "schema_id": "S10",
+      "question": "茶尺蠖危害的作物容易感染的病害，在哪些高发条件下容易发生？",
+      "source": "pest:茶尺蠖",
+      "target": "condition:高温高湿",
+      "path": [
+        "e0338",
+        "e0022",
+        "e0171"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S10-CA02",
+      "split": "calibration",
+      "schema_id": "S10",
+      "question": "小麦蚜虫所危害作物的易感病害与哪些环境条件有关？",
+      "source": "pest:小麦蚜虫",
+      "target": "condition:连续重茬",
+      "path": [
+        "e0317",
+        "e0005",
+        "e0065"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S10-TE01",
+      "split": "test",
+      "schema_id": "S10",
+      "question": "玉米螟危害的作物容易感染的病害，在哪些高发条件下容易发生？",
+      "source": "pest:玉米螟",
+      "target": "condition:光照不足",
+      "path": [
+        "e0320",
+        "e0007",
+        "e0078"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S10-TE02",
+      "split": "test",
+      "schema_id": "S10",
+      "question": "稻纵卷叶螟所危害作物的易感病害与哪些环境条件有关？",
+      "source": "pest:稻纵卷叶螟",
+      "target": "condition:通风不良",
+      "path": [
+        "e0311",
+        "e0002",
+        "e0046"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S10-TE03",
+      "split": "test",
+      "schema_id": "S10",
+      "question": "受烟粉虱危害的作物感染病害后，哪些高发条件会促使其发生？",
+      "source": "pest:烟粉虱",
+      "target": "condition:低温阴雨",
+      "path": [
+        "e0303",
+        "e0011",
+        "e0103"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S10-TE04",
+      "split": "test",
+      "schema_id": "S10",
+      "question": "烟粉虱危害的作物容易感染的病害，在哪些高发条件下容易发生？",
+      "source": "pest:烟粉虱",
+      "target": "condition:湿度骤变",
+      "path": [
+        "e0303",
+        "e0012",
+        "e0108"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S10-TE05",
+      "split": "test",
+      "schema_id": "S10",
+      "question": "棉铃虫所危害作物的易感病害与哪些环境条件有关？",
+      "source": "pest:棉铃虫",
+      "target": "condition:温暖潮湿",
+      "path": [
+        "e0326",
+        "e0009",
+        "e0089"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S10-TE06",
+      "split": "test",
+      "schema_id": "S10",
+      "question": "受灰飞虱危害的作物感染病害后，哪些高发条件会促使其发生？",
+      "source": "pest:灰飞虱",
+      "target": "condition:田间积水",
+      "path": [
+        "e0299",
+        "e0006",
+        "e0070"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S10-TE07",
+      "split": "test",
+      "schema_id": "S10",
+      "question": "烟粉虱危害的作物容易感染的病害，在哪些高发条件下容易发生？",
+      "source": "pest:烟粉虱",
+      "target": "condition:种植过密",
+      "path": [
+        "e0304",
+        "e0013",
+        "e0116"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S10-TE08",
+      "split": "test",
+      "schema_id": "S10",
+      "question": "烟粉虱所危害作物的易感病害与哪些环境条件有关？",
+      "source": "pest:烟粉虱",
+      "target": "condition:高温高湿",
+      "path": [
+        "e0303",
+        "e0010",
+        "e0097"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S10-TE09",
+      "split": "test",
+      "schema_id": "S10",
+      "question": "受棉铃虫危害的作物感染病害后，哪些高发条件会促使其发生？",
+      "source": "pest:棉铃虫",
+      "target": "condition:光照不足",
+      "path": [
+        "e0326",
+        "e0007",
+        "e0078"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S10-TE10",
+      "split": "test",
+      "schema_id": "S10",
+      "question": "灰飞虱危害的作物容易感染的病害，在哪些高发条件下容易发生？",
+      "source": "pest:灰飞虱",
+      "target": "condition:湿度骤变",
+      "path": [
+        "e0300",
+        "e0009",
+        "e0090"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 3,
+      "template_index": 0
+    },
+    {
+      "id": "S10-TE11",
+      "split": "test",
+      "schema_id": "S10",
+      "question": "灰飞虱所危害作物的易感病害与哪些环境条件有关？",
+      "source": "pest:灰飞虱",
+      "target": "condition:种植过密",
+      "path": [
+        "e0299",
+        "e0004",
+        "e0058"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 3,
+      "template_index": 1
+    },
+    {
+      "id": "S10-TE12",
+      "split": "test",
+      "schema_id": "S10",
+      "question": "受斜纹夜蛾危害的作物感染病害后，哪些高发条件会促使其发生？",
+      "source": "pest:斜纹夜蛾",
+      "target": "condition:温暖潮湿",
+      "path": [
+        "e0354",
+        "e0018",
+        "e0146"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "高发条件"
+      ],
+      "hop_count": 3,
+      "template_index": 2
+    },
+    {
+      "id": "S11-TR01",
+      "split": "train",
+      "schema_id": "S11",
+      "question": "黄瓜蚜虫危害的作物容易感染的病害，其推荐药剂都属于哪些药剂类别？",
+      "source": "pest:黄瓜蚜虫",
+      "target": "class:农用抗生素类",
+      "path": [
+        "e0329",
+        "e0013",
+        "e0118",
+        "e0264"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S11-TR02",
+      "split": "train",
+      "schema_id": "S11",
+      "question": "沿害虫灰飞虱的危害对象推理：受害作物易感病害的推荐药剂可归入哪些类别？",
+      "source": "pest:灰飞虱",
+      "target": "class:三唑类",
+      "path": [
+        "e0300",
+        "e0007",
+        "e0080",
+        "e0282"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 4,
+      "template_index": 1
+    },
+    {
+      "id": "S11-TR03",
+      "split": "train",
+      "schema_id": "S11",
+      "question": "烟粉虱所危害作物的易感病害需用推荐药剂，这些药剂属于什么类别？",
+      "source": "pest:烟粉虱",
+      "target": "class:杂环类",
+      "path": [
+        "e0305",
+        "e0017",
+        "e0142",
+        "e0262"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 4,
+      "template_index": 2
+    },
+    {
+      "id": "S11-TR04",
+      "split": "train",
+      "schema_id": "S11",
+      "question": "烟粉虱危害的作物容易感染的病害，其推荐药剂都属于哪些药剂类别？",
+      "source": "pest:烟粉虱",
+      "target": "class:二硫代氨基甲酸酯类",
+      "path": [
+        "e0303",
+        "e0010",
+        "e0099",
+        "e0273"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S11-CA01",
+      "split": "calibration",
+      "schema_id": "S11",
+      "question": "稻纵卷叶螟危害的作物容易感染的病害，其推荐药剂都属于哪些药剂类别？",
+      "source": "pest:稻纵卷叶螟",
+      "target": "class:三唑类",
+      "path": [
+        "e0311",
+        "e0002",
+        "e0047",
+        "e0266"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S11-CA02",
+      "split": "calibration",
+      "schema_id": "S11",
+      "question": "沿害虫大豆食心虫的危害对象推理：受害作物易感病害的推荐药剂可归入哪些类别？",
+      "source": "pest:大豆食心虫",
+      "target": "class:杂环类",
+      "path": [
+        "e0347",
+        "e0031",
+        "e0226",
+        "e0259"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 4,
+      "template_index": 1
+    },
+    {
+      "id": "S11-TE01",
+      "split": "test",
+      "schema_id": "S11",
+      "question": "烟粉虱危害的作物容易感染的病害，其推荐药剂都属于哪些药剂类别？",
+      "source": "pest:烟粉虱",
+      "target": "class:杂环类",
+      "path": [
+        "e0305",
+        "e0017",
+        "e0141",
+        "e0281"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S11-TE02",
+      "split": "test",
+      "schema_id": "S11",
+      "question": "沿害虫茶尺蠖的危害对象推理：受害作物易感病害的推荐药剂可归入哪些类别？",
+      "source": "pest:茶尺蠖",
+      "target": "class:三唑类",
+      "path": [
+        "e0338",
+        "e0022",
+        "e0173",
+        "e0267"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 4,
+      "template_index": 1
+    },
+    {
+      "id": "S11-TE03",
+      "split": "test",
+      "schema_id": "S11",
+      "question": "玉米螟所危害作物的易感病害需用推荐药剂，这些药剂属于什么类别？",
+      "source": "pest:玉米螟",
+      "target": "class:杂环类",
+      "path": [
+        "e0321",
+        "e0017",
+        "e0142",
+        "e0262"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 4,
+      "template_index": 2
+    },
+    {
+      "id": "S11-TE04",
+      "split": "test",
+      "schema_id": "S11",
+      "question": "棉铃虫危害的作物容易感染的病害，其推荐药剂都属于哪些药剂类别？",
+      "source": "pest:棉铃虫",
+      "target": "class:苯并咪唑类",
+      "path": [
+        "e0324",
+        "e0011",
+        "e0105",
+        "e0280"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S11-TE05",
+      "split": "test",
+      "schema_id": "S11",
+      "question": "沿害虫柑橘木虱的危害对象推理：受害作物易感病害的推荐药剂可归入哪些类别？",
+      "source": "pest:柑橘木虱",
+      "target": "class:昆虫生长调节剂类",
+      "path": [
+        "e0308",
+        "e0020",
+        "e0159",
+        "e0295"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 4,
+      "template_index": 1
+    },
+    {
+      "id": "S11-TE06",
+      "split": "test",
+      "schema_id": "S11",
+      "question": "稻纵卷叶螟所危害作物的易感病害需用推荐药剂，这些药剂属于什么类别？",
+      "source": "pest:稻纵卷叶螟",
+      "target": "class:生物源杀虫剂",
+      "path": [
+        "e0311",
+        "e0003",
+        "e0053",
+        "e0294"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 4,
+      "template_index": 2
+    },
+    {
+      "id": "S11-TE07",
+      "split": "test",
+      "schema_id": "S11",
+      "question": "油菜蚜虫危害的作物容易感染的病害，其推荐药剂都属于哪些药剂类别？",
+      "source": "pest:油菜蚜虫",
+      "target": "class:三唑类",
+      "path": [
+        "e0341",
+        "e0025",
+        "e0191",
+        "e0258"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S11-TE08",
+      "split": "test",
+      "schema_id": "S11",
+      "question": "沿害虫黄瓜蚜虫的危害对象推理：受害作物易感病害的推荐药剂可归入哪些类别？",
+      "source": "pest:黄瓜蚜虫",
+      "target": "class:咪唑类",
+      "path": [
+        "e0329",
+        "e0013",
+        "e0117",
+        "e0283"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 4,
+      "template_index": 1
+    },
+    {
+      "id": "S11-TE09",
+      "split": "test",
+      "schema_id": "S11",
+      "question": "马铃薯蚜虫所危害作物的易感病害需用推荐药剂，这些药剂属于什么类别？",
+      "source": "pest:马铃薯蚜虫",
+      "target": "class:甲氧基丙烯酸酯类",
+      "path": [
+        "e0344",
+        "e0028",
+        "e0208",
+        "e0268"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 4,
+      "template_index": 2
+    },
+    {
+      "id": "S11-TE10",
+      "split": "test",
+      "schema_id": "S11",
+      "question": "草地贪夜蛾危害的作物容易感染的病害，其推荐药剂都属于哪些药剂类别？",
+      "source": "pest:草地贪夜蛾",
+      "target": "class:拟除虫菊酯类",
+      "path": [
+        "e0358",
+        "e0009",
+        "e0091",
+        "e0292"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S11-TE11",
+      "split": "test",
+      "schema_id": "S11",
+      "question": "沿害虫烟粉虱的危害对象推理：受害作物易感病害的推荐药剂可归入哪些类别？",
+      "source": "pest:烟粉虱",
+      "target": "class:农用抗生素类",
+      "path": [
+        "e0304",
+        "e0013",
+        "e0118",
+        "e0264"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 4,
+      "template_index": 1
+    },
+    {
+      "id": "S11-TE12",
+      "split": "test",
+      "schema_id": "S11",
+      "question": "烟粉虱所危害作物的易感病害需用推荐药剂，这些药剂属于什么类别？",
+      "source": "pest:烟粉虱",
+      "target": "class:二甲酰亚胺类",
+      "path": [
+        "e0304",
+        "e0015",
+        "e0130",
+        "e0278"
+      ],
+      "relation_sequence": [
+        "危害作物",
+        "易感病害",
+        "推荐药剂",
+        "药剂类别"
+      ],
+      "hop_count": 4,
+      "template_index": 2
+    },
+    {
+      "id": "S12-TR01",
+      "split": "train",
+      "schema_id": "S12",
+      "question": "番茄黄化曲叶病毒病的传播媒介危害的作物容易感染的病害，推荐使用哪些药剂？",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "target": "pesticide:叶枯唑",
+      "path": [
+        "e0112",
+        "e0303",
+        "e0010",
+        "e0098"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S12-TR02",
+      "split": "train",
+      "schema_id": "S12",
+      "question": "由小麦丛矮病的传播媒介继续推理：其危害作物的易感病害可用哪些推荐药剂？",
+      "source": "disease:小麦丛矮病",
+      "target": "pesticide:噻呋酰胺",
+      "path": [
+        "e0074",
+        "e0299",
+        "e0004",
+        "e0061"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 4,
+      "template_index": 1
+    },
+    {
+      "id": "S12-TR03",
+      "split": "train",
+      "schema_id": "S12",
+      "question": "玉米粗缩病经传播媒介危害的作物发生易感病害后，推荐用什么药剂？",
+      "source": "disease:玉米粗缩病",
+      "target": "pesticide:苏云金杆菌",
+      "path": [
+        "e0093",
+        "e0298",
+        "e0003",
+        "e0054"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 4,
+      "template_index": 2
+    },
+    {
+      "id": "S12-TR04",
+      "split": "train",
+      "schema_id": "S12",
+      "question": "水稻条纹叶枯病的传播媒介危害的作物容易感染的病害，推荐使用哪些药剂？",
+      "source": "disease:水稻条纹叶枯病",
+      "target": "pesticide:腐霉利",
+      "path": [
+        "e0055",
+        "e0298",
+        "e0002",
+        "e0048"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S12-CA01",
+      "split": "calibration",
+      "schema_id": "S12",
+      "question": "玉米粗缩病的传播媒介危害的作物容易感染的病害，推荐使用哪些药剂？",
+      "source": "disease:玉米粗缩病",
+      "target": "pesticide:烯酰吗啉",
+      "path": [
+        "e0093",
+        "e0298",
+        "e0001",
+        "e0042"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S12-CA02",
+      "split": "calibration",
+      "schema_id": "S12",
+      "question": "由小麦丛矮病的传播媒介继续推理：其危害作物的易感病害可用哪些推荐药剂？",
+      "source": "disease:小麦丛矮病",
+      "target": "pesticide:乙基多杀菌素",
+      "path": [
+        "e0074",
+        "e0298",
+        "e0003",
+        "e0053"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 4,
+      "template_index": 1
+    },
+    {
+      "id": "S12-TE01",
+      "split": "test",
+      "schema_id": "S12",
+      "question": "番茄黄化曲叶病毒病的传播媒介危害的作物容易感染的病害，推荐使用哪些药剂？",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "target": "pesticide:丙森锌",
+      "path": [
+        "e0112",
+        "e0305",
+        "e0016",
+        "e0135"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S12-TE02",
+      "split": "test",
+      "schema_id": "S12",
+      "question": "由小麦丛矮病的传播媒介继续推理：其危害作物的易感病害可用哪些推荐药剂？",
+      "source": "disease:小麦丛矮病",
+      "target": "pesticide:甲基硫菌灵",
+      "path": [
+        "e0074",
+        "e0299",
+        "e0004",
+        "e0060"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 4,
+      "template_index": 1
+    },
+    {
+      "id": "S12-TE03",
+      "split": "test",
+      "schema_id": "S12",
+      "question": "玉米粗缩病经传播媒介危害的作物发生易感病害后，推荐用什么药剂？",
+      "source": "disease:玉米粗缩病",
+      "target": "pesticide:噻呋酰胺",
+      "path": [
+        "e0093",
+        "e0299",
+        "e0004",
+        "e0061"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 4,
+      "template_index": 2
+    },
+    {
+      "id": "S12-TE04",
+      "split": "test",
+      "schema_id": "S12",
+      "question": "玉米粗缩病的传播媒介危害的作物容易感染的病害，推荐使用哪些药剂？",
+      "source": "disease:玉米粗缩病",
+      "target": "pesticide:甲基硫菌灵",
+      "path": [
+        "e0093",
+        "e0299",
+        "e0004",
+        "e0060"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S12-TE05",
+      "split": "test",
+      "schema_id": "S12",
+      "question": "由水稻条纹叶枯病的传播媒介继续推理：其危害作物的易感病害可用哪些推荐药剂？",
+      "source": "disease:水稻条纹叶枯病",
+      "target": "pesticide:氟硅唑",
+      "path": [
+        "e0055",
+        "e0300",
+        "e0007",
+        "e0080"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 4,
+      "template_index": 1
+    },
+    {
+      "id": "S12-TE06",
+      "split": "test",
+      "schema_id": "S12",
+      "question": "番茄黄化曲叶病毒病经传播媒介危害的作物发生易感病害后，推荐用什么药剂？",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "target": "pesticide:咪鲜胺",
+      "path": [
+        "e0112",
+        "e0304",
+        "e0013",
+        "e0117"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 4,
+      "template_index": 2
+    },
+    {
+      "id": "S12-TE07",
+      "split": "test",
+      "schema_id": "S12",
+      "question": "番茄黄化曲叶病毒病的传播媒介危害的作物容易感染的病害，推荐使用哪些药剂？",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "target": "pesticide:叶枯唑",
+      "path": [
+        "e0112",
+        "e0305",
+        "e0017",
+        "e0142"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S12-TE08",
+      "split": "test",
+      "schema_id": "S12",
+      "question": "由番茄黄化曲叶病毒病的传播媒介继续推理：其危害作物的易感病害可用哪些推荐药剂？",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "target": "pesticide:啶酰菌胺",
+      "path": [
+        "e0112",
+        "e0305",
+        "e0016",
+        "e0136"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 4,
+      "template_index": 1
+    },
+    {
+      "id": "S12-TE09",
+      "split": "test",
+      "schema_id": "S12",
+      "question": "番茄黄化曲叶病毒病经传播媒介危害的作物发生易感病害后，推荐用什么药剂？",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "target": "pesticide:乙烯菌核利",
+      "path": [
+        "e0112",
+        "e0304",
+        "e0015",
+        "e0130"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 4,
+      "template_index": 2
+    },
+    {
+      "id": "S12-TE10",
+      "split": "test",
+      "schema_id": "S12",
+      "question": "番茄黄化曲叶病毒病的传播媒介危害的作物容易感染的病害，推荐使用哪些药剂？",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "target": "pesticide:霜脲氰",
+      "path": [
+        "e0112",
+        "e0304",
+        "e0014",
+        "e0124"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S12-TE11",
+      "split": "test",
+      "schema_id": "S12",
+      "question": "由水稻条纹叶枯病的传播媒介继续推理：其危害作物的易感病害可用哪些推荐药剂？",
+      "source": "disease:水稻条纹叶枯病",
+      "target": "pesticide:噻呋酰胺",
+      "path": [
+        "e0055",
+        "e0299",
+        "e0004",
+        "e0061"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 4,
+      "template_index": 1
+    },
+    {
+      "id": "S12-TE12",
+      "split": "test",
+      "schema_id": "S12",
+      "question": "小麦丛矮病经传播媒介危害的作物发生易感病害后，推荐用什么药剂？",
+      "source": "disease:小麦丛矮病",
+      "target": "pesticide:辛菌胺",
+      "path": [
+        "e0074",
+        "e0299",
+        "e0005",
+        "e0066"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "推荐药剂"
+      ],
+      "hop_count": 4,
+      "template_index": 2
+    },
+    {
+      "id": "S13-TR01",
+      "split": "train",
+      "schema_id": "S13",
+      "question": "番茄黄化曲叶病毒病的传播媒介危害的作物容易感染的病害，有哪些典型症状？",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "target": "symptom:叶片疱疹状突起",
+      "path": [
+        "e0112",
+        "e0305",
+        "e0018",
+        "e0144"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S13-TR02",
+      "split": "train",
+      "schema_id": "S13",
+      "question": "沿水稻条纹叶枯病的传播媒介与危害作物继续推理：受害作物的易感病害有哪些症状？",
+      "source": "disease:水稻条纹叶枯病",
+      "target": "symptom:叶片穿孔",
+      "path": [
+        "e0055",
+        "e0300",
+        "e0007",
+        "e0076"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 4,
+      "template_index": 1
+    },
+    {
+      "id": "S13-TR03",
+      "split": "train",
+      "schema_id": "S13",
+      "question": "番茄黄化曲叶病毒病经传播媒介危害的作物发生易感病害后，通常表现为何种症状？",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "target": "symptom:果实软腐",
+      "path": [
+        "e0112",
+        "e0303",
+        "e0011",
+        "e0101"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 4,
+      "template_index": 2
+    },
+    {
+      "id": "S13-TR04",
+      "split": "train",
+      "schema_id": "S13",
+      "question": "玉米粗缩病的传播媒介危害的作物容易感染的病害，有哪些典型症状？",
+      "source": "disease:玉米粗缩病",
+      "target": "symptom:穗颈褐变",
+      "path": [
+        "e0093",
+        "e0298",
+        "e0003",
+        "e0050"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S13-CA01",
+      "split": "calibration",
+      "schema_id": "S13",
+      "question": "水稻条纹叶枯病的传播媒介危害的作物容易感染的病害，有哪些典型症状？",
+      "source": "disease:水稻条纹叶枯病",
+      "target": "symptom:褐色斑点",
+      "path": [
+        "e0055",
+        "e0299",
+        "e0006",
+        "e0068"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S13-CA02",
+      "split": "calibration",
+      "schema_id": "S13",
+      "question": "沿番茄黄化曲叶病毒病的传播媒介与危害作物继续推理：受害作物的易感病害有哪些症状？",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "target": "symptom:叶片黄化",
+      "path": [
+        "e0112",
+        "e0304",
+        "e0014",
+        "e0120"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 4,
+      "template_index": 1
+    },
+    {
+      "id": "S13-TE01",
+      "split": "test",
+      "schema_id": "S13",
+      "question": "小麦丛矮病的传播媒介危害的作物容易感染的病害，有哪些典型症状？",
+      "source": "disease:小麦丛矮病",
+      "target": "symptom:叶片卷曲",
+      "path": [
+        "e0074",
+        "e0300",
+        "e0007",
+        "e0075"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S13-TE02",
+      "split": "test",
+      "schema_id": "S13",
+      "question": "沿玉米粗缩病的传播媒介与危害作物继续推理：受害作物的易感病害有哪些症状？",
+      "source": "disease:玉米粗缩病",
+      "target": "symptom:叶片疱疹状突起",
+      "path": [
+        "e0093",
+        "e0299",
+        "e0005",
+        "e0062"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 4,
+      "template_index": 1
+    },
+    {
+      "id": "S13-TE03",
+      "split": "test",
+      "schema_id": "S13",
+      "question": "水稻条纹叶枯病经传播媒介危害的作物发生易感病害后，通常表现为何种症状？",
+      "source": "disease:水稻条纹叶枯病",
+      "target": "symptom:灰白色霉层",
+      "path": [
+        "e0055",
+        "e0299",
+        "e0005",
+        "e0063"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 4,
+      "template_index": 2
+    },
+    {
+      "id": "S13-TE04",
+      "split": "test",
+      "schema_id": "S13",
+      "question": "玉米粗缩病的传播媒介危害的作物容易感染的病害，有哪些典型症状？",
+      "source": "disease:玉米粗缩病",
+      "target": "symptom:生长矮化",
+      "path": [
+        "e0093",
+        "e0299",
+        "e0004",
+        "e0056"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S13-TE05",
+      "split": "test",
+      "schema_id": "S13",
+      "question": "沿小麦丛矮病的传播媒介与危害作物继续推理：受害作物的易感病害有哪些症状？",
+      "source": "disease:小麦丛矮病",
+      "target": "symptom:白色粉状霉层",
+      "path": [
+        "e0074",
+        "e0298",
+        "e0002",
+        "e0043"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 4,
+      "template_index": 1
+    },
+    {
+      "id": "S13-TE06",
+      "split": "test",
+      "schema_id": "S13",
+      "question": "番茄黄化曲叶病毒病经传播媒介危害的作物发生易感病害后，通常表现为何种症状？",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "target": "symptom:生长矮化",
+      "path": [
+        "e0112",
+        "e0305",
+        "e0017",
+        "e0138"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 4,
+      "template_index": 2
+    },
+    {
+      "id": "S13-TE07",
+      "split": "test",
+      "schema_id": "S13",
+      "question": "番茄黄化曲叶病毒病的传播媒介危害的作物容易感染的病害，有哪些典型症状？",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "target": "symptom:整株枯死",
+      "path": [
+        "e0112",
+        "e0303",
+        "e0010",
+        "e0094"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S13-TE08",
+      "split": "test",
+      "schema_id": "S13",
+      "question": "沿玉米粗缩病的传播媒介与危害作物继续推理：受害作物的易感病害有哪些症状？",
+      "source": "disease:玉米粗缩病",
+      "target": "symptom:籽粒变色",
+      "path": [
+        "e0093",
+        "e0300",
+        "e0008",
+        "e0082"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 4,
+      "template_index": 1
+    },
+    {
+      "id": "S13-TE09",
+      "split": "test",
+      "schema_id": "S13",
+      "question": "番茄黄化曲叶病毒病经传播媒介危害的作物发生易感病害后，通常表现为何种症状？",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "target": "symptom:根系腐烂",
+      "path": [
+        "e0112",
+        "e0305",
+        "e0017",
+        "e0137"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 4,
+      "template_index": 2
+    },
+    {
+      "id": "S13-TE10",
+      "split": "test",
+      "schema_id": "S13",
+      "question": "小麦丛矮病的传播媒介危害的作物容易感染的病害，有哪些典型症状？",
+      "source": "disease:小麦丛矮病",
+      "target": "symptom:植株萎蔫",
+      "path": [
+        "e0074",
+        "e0298",
+        "e0001",
+        "e0038"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 4,
+      "template_index": 0
+    },
+    {
+      "id": "S13-TE11",
+      "split": "test",
+      "schema_id": "S13",
+      "question": "沿番茄黄化曲叶病毒病的传播媒介与危害作物继续推理：受害作物的易感病害有哪些症状？",
+      "source": "disease:番茄黄化曲叶病毒病",
+      "target": "symptom:灰白色霉层",
+      "path": [
+        "e0112",
+        "e0305",
+        "e0016",
+        "e0131"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 4,
+      "template_index": 1
+    },
+    {
+      "id": "S13-TE12",
+      "split": "test",
+      "schema_id": "S13",
+      "question": "柑橘黄龙病经传播媒介危害的作物发生易感病害后，通常表现为何种症状？",
+      "source": "disease:柑橘黄龙病",
+      "target": "symptom:茎秆褐变",
+      "path": [
+        "e0161",
+        "e0308",
+        "e0021",
+        "e0163"
+      ],
+      "relation_sequence": [
+        "传播媒介",
+        "危害作物",
+        "易感病害",
+        "典型症状"
+      ],
+      "hop_count": 4,
+      "template_index": 2
+    }
+  ],
+  "counts": {
+    "train": 52,
+    "calibration": 26,
+    "test": 151
+  },
+  "per_schema": {
+    "S01": {
+      "available": 72,
+      "train": 4,
+      "calibration": 2,
+      "test": 12
+    },
+    "S02": {
+      "available": 72,
+      "train": 4,
+      "calibration": 2,
+      "test": 12
+    },
+    "S03": {
+      "available": 72,
+      "train": 4,
+      "calibration": 2,
+      "test": 12
+    },
+    "S04": {
+      "available": 72,
+      "train": 4,
+      "calibration": 2,
+      "test": 12
+    },
+    "S05": {
+      "available": 72,
+      "train": 4,
+      "calibration": 2,
+      "test": 12
+    },
+    "S06": {
+      "available": 13,
+      "train": 4,
+      "calibration": 2,
+      "test": 7
+    },
+    "S07": {
+      "available": 34,
+      "train": 4,
+      "calibration": 2,
+      "test": 12
+    },
+    "S08": {
+      "available": 162,
+      "train": 4,
+      "calibration": 2,
+      "test": 12
+    },
+    "S09": {
+      "available": 162,
+      "train": 4,
+      "calibration": 2,
+      "test": 12
+    },
+    "S10": {
+      "available": 162,
+      "train": 4,
+      "calibration": 2,
+      "test": 12
+    },
+    "S11": {
+      "available": 162,
+      "train": 4,
+      "calibration": 2,
+      "test": 12
+    },
+    "S12": {
+      "available": 68,
+      "train": 4,
+      "calibration": 2,
+      "test": 12
+    },
+    "S13": {
+      "available": 68,
+      "train": 4,
+      "calibration": 2,
+      "test": 12
+    }
+  }
+}
